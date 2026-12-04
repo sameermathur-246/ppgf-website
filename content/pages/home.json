@@ -1,0 +1,266 @@
+{
+  "title": "The Policy, Politics and Governance Foundation (PPGF)",
+  "route": "/",
+  "sections": [
+    {
+      "id": "home-hero",
+      "type": "homeHero",
+      "heading": "Building India's <em>Public Leadership</em> Pipeline",
+      "paragraphs": [
+        "<p>The Policy, Politics and Governance Foundation (PPGF) identifies, trains, places and nurtures young talent to strengthen India's political, policy and governance ecosystem.</p>"
+      ],
+      "image": "/assets/PPGFBanner_7.jpeg",
+      "video": "/assets/PPGFBanner.mp4",
+      "buttons": [
+        {
+          "label": "Explore Our Programmes",
+          "href": "/#programmes"
+        }
+      ]
+    },
+    {
+      "id": "section-27fcd02",
+      "type": "heading",
+      "heading": "Developing the <em>Talent</em> India Needs",
+      "paragraphs": [
+        "<p>The Policy, Politics and Governance Foundation exists to build the human capital that India's policy, politics and governance machinery needs.</p>"
+      ]
+    },
+    {
+      "id": "section-daabd8e",
+      "type": "collage",
+      "heading": "",
+      "paragraphs": [
+        "<p>India's transformation into a modern and industrialised nation requires not only serious ideas and political will, but also trained, capable and mission-driven professionals who can translate national ambition into governed reality.</p>",
+        "<p>PPGF seeks to build this talent pipeline by identifying, training, placing and nurturing young Indians at the heart of political, policy and public-intellectual work.</p>"
+      ],
+      "image": "/assets/aboutLeft.webp",
+      "secondaryImage": "/assets/aboutTop.webp",
+      "buttons": [
+        {
+          "label": "Learn More",
+          "href": "/about-us/"
+        }
+      ]
+    },
+    {
+      "id": "section-e92d55c",
+      "type": "stats",
+      "heading": "",
+      "paragraphs": [],
+      "items": [
+        {
+          "value": "500",
+          "suffix": "+",
+          "label": "Fellows",
+          "icon": "/assets/fellows-1.svg",
+          "description": "Students and young professionals have participated in PPGF programmes to explore careers and opportunities in policy, politics, and governance."
+        },
+        {
+          "value": "3",
+          "suffix": " Programmes",
+          "label": "Learning",
+          "icon": "/assets/learning-1.svg",
+          "description": "Structured pathways designed for different stages of learning and professional development."
+        },
+        {
+          "value": "100",
+          "suffix": "+",
+          "label": "Network",
+          "icon": "/assets/Network-cion-1.svg",
+          "description": "Experts, practitioners, policymakers, and mentors contributing to the learning ecosystem."
+        },
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Engagement",
+          "icon": "/assets/engagement-1.svg",
+          "description": "Workshops, discussions, interactions, and learning engagements conducted across cohorts."
+        },
+        {
+          "value": "1000",
+          "suffix": "+",
+          "label": "Opportunities",
+          "icon": "/assets/opportunities-1.svg",
+          "description": "Applications received from individuals seeking to understand and engage with governance and public systems."
+        }
+      ]
+    },
+    {
+      "id": "programmes",
+      "type": "programmeCards",
+      "heading": "Our <em>Programmes</em>",
+      "paragraphs": [
+        "<p>PPGF's programmes are designed as a connected pathway that carries young talent from first exposure to deeper intellectual development and practical engagement with India's political and governance institutions.</p>",
+        "<p>Each programme offers a distinct opportunity to develop the knowledge, skills and professional capabilities required to contribute to India's political, policy and governance ecosystem.</p>"
+      ],
+      "cards": [
+        {
+          "title": "Introductory Course to Political Consulting (ICPC) Internship",
+          "description": "The entry point into the political and policy ecosystem, providing students and young professionals with structured learning and practical exposure to political consulting, Indian democracy, public policy and electoral processes.",
+          "image": "/assets/icpc-identity-reverse.svg",
+          "link": {
+            "label": "Explore",
+            "href": "/introductory-course-to-political-consulting/"
+          },
+          "background": "/assets/img_icpc.jpg",
+          "color": "#b68234"
+        },
+        {
+          "title": "Accelerating India Fellowship",
+          "description": "A year-long immersive programme supporting exceptional individuals in producing book-length works across culture, society, technology, economy and politics, contributing ideas and perspectives to India's intellectual and developmental journey.",
+          "image": "/assets/aif-identity-reverse.svg",
+          "link": {
+            "label": "Explore",
+            "href": "/accelerating-india-fellowship/"
+          },
+          "background": "/assets/img_aif.jpg",
+          "color": "#641a32"
+        },
+        {
+          "title": "Mookerjee Fellowship",
+          "description": "PPGF's flagship programme, placing trained young graduates and professionals in the offices of senior political leaders. Through intensive training and practical engagement, Fellows work on political strategy, legislative research, media communications and election campaigning.",
+          "image": "/assets/mookerjee-fellowship-identity-reverse.svg",
+          "link": {
+            "label": "Explore",
+            "href": "/mookerjee-fellowship/"
+          },
+          "background": "/assets/img_mf.jpg",
+          "color": "#ac4f33"
+        }
+      ]
+    },
+    {
+      "id": "section-3a6389a",
+      "type": "quotes",
+      "heading": "In Their <em>Words</em>",
+      "paragraphs": [
+        "<p>PPGF's work is reflected in the confidence placed in its Fellows by public leaders. The following testimonials from leaders associated with the Mookerjee Fellowship demonstrate the contributions of Fellows to political, parliamentary, governance, research and public-engagement assignments.</p>"
+      ],
+      "quotes": [
+        {
+          "name": "Shri Mansukh Mandaviya",
+          "role": "Union Minister, Labour and Employment",
+          "quote": "Abhigyan Pandey (2025-26) has been working with my office across a range of political, governance, research, and youth engagement assignments. He was associated with the team during the Puducherry Elections 2026 and has contributed significantly to political work undertaken by the office. He also assists in the preparation of political briefs, background notes, and materials related to my official tours and visits. He has demonstrated the ability to work across diverse assignments and manage multiple responsibilities simultaneously."
+        },
+        {
+          "name": "Shri Sambit Patra",
+          "role": "Member of Parliament, Lok Sabha, Puri",
+          "quote": "The Mookerjee Fellow, Deba Prasad Nayak (2025-26) has been a reliable asset to our team. He actively managed our door-to-door grievance campaigns and efficiently handled daily administrative tasks. I also appreciate his well researched policy briefs and clear speech pointers for different occasions. He also worked in coordination with the team on our CSR initiatives."
+        },
+        {
+          "name": "Shri Sujeet Kumar",
+          "role": "Member of Parliament, Rajya Sabha, Odisha",
+          "quote": "Urmika Pandey (2025-26) has been an asset to my office in terms of helping me with my research work, with my parliamentary interventions, helping me do research for writing articles, for my public speeches. In fact, the fellowship is extremely competitive, I’m told, and the fellows are selected through a very, very rigorous process, and I can vouch for the competence and the quality and the kind of fellows that are selected."
+        },
+        {
+          "name": "Dr. Hemang Joshi",
+          "role": "",
+          "quote": "Just as a nation requires trained leadership, it equally needs a skilled executive cadre to drive governance and seamlessly execute a leader’s core vision. This is precisely the preparation the Mookerjee Fellowship delivers. The results of their rigorous training and selection are clearly visible when working with the fellows. They consistently deliver high-value, strategic inputs with minimal supervision because they deeply understand our goals. All credit goes to the fellows and the process that shapes them."
+        },
+        {
+          "name": "Shri Kartikeya Sharma",
+          "role": "",
+          "quote": "As a Mookerjee Fellow, Prateek Mundeja made valuable contributions to legislative and policy research in the office. He supported research and analysis for Parliamentary sessions, tracked MPLADS fund utilisation, and assisted with project management and coordination during the Namo Shakti Rath initiative. Throughout his fellowship, he demonstrated strong analytical abilities, a professional work ethic, dedication, and a willingness to take ownership of diverse responsibilities, making him a valuable asset to the team."
+        },
+        {
+          "name": "Shri Biplab Kumar Deb",
+          "role": "",
+          "quote": "The fellow demonstrated immense versatility while working on the West Bengal elections and provided valuable inputs in codification of data and communicating with grassroots volunteers to gather indispensable election information that helped consolidate the campaign. She has demonstrated great coordination that has contributed in the overall efficiency in the deliverables of the office, and her work ethic has been truly commendable."
+        },
+        {
+          "name": "Shri Pabitra Margherita",
+          "role": "",
+          "quote": "Working with Hirak through the Mookerjee Fellowship has been a rewarding experience. He has consistently demonstrated diligence, professionalism, and a strong understanding of public policy and governance. His research skills have made him a dependable colleague. The Mookerjee Fellowship deserves appreciation for its well-structured curriculum, rigorous training, mentorship, and hands-on exposure, which effectively prepare young professionals for meaningful public service. Hirak has made excellent use of these opportunities, growing into a confident and capable professional. I am confident he will continue to excel and make valuable contributions in his future endeavours."
+        },
+        {
+          "name": "Shri PP Chaudhary",
+          "role": "",
+          "quote": "Unlike the United States of America, India does not have a well-established tradition of appointing Research Associates to Members of Parliament. The Mookerjee Fellowship directly addresses this gap by placing skilled researchers in parliamentary offices. Research plays a vital role in the policymaking process, with its impact extending far beyond individual offices to the nation as a whole. As the Mookerjee Fellow in my office, Sanskriti proved herself to be an exceptional researcher and a dependable professional. She independently handled responsibilities across legislative, policy, and parliamentary matters with remarkable efficiency, consistently delivered high-quality work ahead of deadlines. Her intellectual maturity, diligence, and commitment to excellence are qualities increasingly rare among young professionals. The Mookerjee Fellowship is a noteworthy initiative that strengthens the functioning of parliamentary offices and contributes meaningfully to informed policymaking. Sanskriti's exemplary work is a testament to the value such a programme brings, and I believe it should be expanded to benefit many more Members of Parliament across the country."
+        }
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "section-2d2dc6e",
+      "type": "articles",
+      "heading": "Unlock <em>the world</em><br> of policymaking",
+      "paragraphs": [
+        "<div><p>Explore discussions, essays, interviews, and expert perspectives examining the institutions, ideas, and public debates shaping India’s future. Stay informed through thoughtful analysis and conversations from practitioners, researchers, and policy leaders.</p></div>"
+      ],
+      "articles": [
+        {
+          "title": "India’s First Coal Exchange: Key to Enhance Market Transparency",
+          "href": "/indias-first-coal-exchange-key-to-enhance-market-transparency/",
+          "image": "/assets/img_coal-exchange.jpg"
+        },
+        {
+          "title": "Rising East: BJP’s Northeast Success Story",
+          "href": "/rising-east-bjps-northeast-success-story/",
+          "image": "/assets/img_bjp-northeast.jpg"
+        },
+        {
+          "title": "India Hosting the Olympics",
+          "href": "/india-hosting-the-olympics/",
+          "image": "/assets/img_olympics.jpg"
+        },
+        {
+          "title": "Cleared for Takeoff: Bharat’s Journey to Aviation Supremacy",
+          "href": "/cleared-for-takeoff-bharats-journey-to-aviation-supremacy/",
+          "image": "/assets/img_avation.jpg"
+        }
+      ],
+      "carousel": true
+    },
+    {
+      "id": "section-a5508d3",
+      "type": "heading",
+      "heading": "Connect. <em>Network.</em><br> <em>Grow.</em> Repeat.",
+      "paragraphs": [
+        "<div><p>Explore discussions, essays, interviews, and expert perspectives examining the institutions, ideas, and public debates shaping India’s future. Stay informed through thoughtful analysis and conversations from practitioners, researchers, and policy leaders.</p></div>"
+      ]
+    },
+    {
+      "id": "section-742d97d",
+      "type": "featureCards",
+      "heading": "",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "Workshops",
+          "description": "Weekend deep-dives with sitting MPs, election strategists and bureaucrats.",
+          "image": "/assets/presentation.svg",
+          "background": "/assets/img_workshops.jpg"
+        },
+        {
+          "title": "Testimonials",
+          "description": "PPGF didn't teach me policy — it put me inside the room where policy gets written.",
+          "image": "/assets/Testimonials-1.svg",
+          "background": "/assets/testimonials.webp"
+        },
+        {
+          "title": "X Forum",
+          "description": "Daily threads, weekly Spaces, monthly debates with the PPGF network.",
+          "image": "/assets/X-Forum-1.svg",
+          "background": "/assets/img_X-forum.jpg"
+        }
+      ]
+    },
+    {
+      "id": "connect-with-ppgf",
+      "type": "cta",
+      "heading": "Be Part of India's <em>Public Leadership</em> Ecosystem",
+      "paragraphs": [
+        "<p>PPGF seeks to bring together talented individuals, public leaders, political professionals, policymakers, researchers and institutions committed to strengthening India's political, policy and governance ecosystem.</p>",
+        "<p>Whether through our programmes or wider institutional network, there are multiple ways to contribute to this endeavour.</p>"
+      ],
+      "image": "/assets/gov-journeyBg.webp",
+      "buttons": [
+        {
+          "label": "Apply Now",
+          "href": "/introductory-course-to-political-consulting/#apply"
+        }
+      ]
+    }
+  ]
+}

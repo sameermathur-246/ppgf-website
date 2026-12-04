@@ -1,0 +1,391 @@
+{
+  "title": "Accelerating India Fellowship",
+  "route": "/accelerating-india-fellowship/",
+  "sections": [
+    {
+      "id": "section-02891bc",
+      "type": "programmeBanner",
+      "heading": "",
+      "paragraphs": [],
+      "image": "/assets/aif-identity-reverse.svg",
+      "links": [
+        {
+          "label": "About",
+          "href": "#about"
+        },
+        {
+          "label": "Structure",
+          "href": "#structure"
+        },
+        {
+          "label": "Experience",
+          "href": "#experience"
+        },
+        {
+          "label": "Eligibility",
+          "href": "#eligibility"
+        },
+        {
+          "label": "Process",
+          "href": "#process"
+        },
+        {
+          "label": "FAQs",
+          "href": "#faqs"
+        },
+        {
+          "label": "Apply",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "split",
+      "heading": "Accelerating <em>India</em> Fellowship",
+      "paragraphs": [
+        "<p>The Accelerating India Fellowship (AIF) is a year-long programme that supports exceptional individuals in producing original, book-length works across economics, technology, politics, culture and society.</p>",
+        "<p>Through intellectual mentorship, editorial guidance and institutional support, the Fellowship seeks to cultivate a new generation of Indian thinkers and authors.</p>"
+      ],
+      "image": "/assets/aifAbout.webp",
+      "buttons": [
+        {
+          "label": "Explore Our Projects",
+          "href": "#projects"
+        },
+        {
+          "label": "Subscribe to our newsletter",
+          "href": "https://www.acceleratingindia.co.in/subscribe"
+        }
+      ],
+      "subheading": "Ideas for an India in the Making"
+    },
+    {
+      "id": "intellectual-infrastructure",
+      "type": "heading",
+      "heading": "Building <em>India's Intellectual Infrastructure</em>",
+      "paragraphs": [
+        "<p>A rapidly transforming India needs a vibrant intellectual ecosystem that can make sense of its emerging realities, articulate its ambitions and explore its future possibilities.</p>",
+        "<p>The Accelerating India Fellowship seeks to build this ecosystem by identifying intellectual talent and providing the institutional backing necessary to turn promising ideas into enduring works.</p>"
+      ]
+    },
+    {
+      "id": "themes",
+      "type": "iconCards",
+      "iconBadge": true,
+      "heading": "Fellowship <em>themes</em>",
+      "cards": [
+        {
+          "title": "Economy and Development",
+          "description": "Understanding India's economic transformation, industrialisation, entrepreneurship and pathways to prosperity.",
+          "icon": "/assets/aif-theme-1.svg"
+        },
+        {
+          "title": "Science and Technology",
+          "description": "Exploring emerging technologies, scientific capabilities and their implications for India's future.",
+          "icon": "/assets/aif-theme-2.svg"
+        },
+        {
+          "title": "Politics and Institutions",
+          "description": "Examining political transformations, governance, institutional capabilities and the exercise of public power.",
+          "icon": "/assets/aif-theme-3.svg"
+        },
+        {
+          "title": "Society and Culture",
+          "description": "Investigating India's changing social realities, cultural expressions and collective aspirations.",
+          "icon": "/assets/aif-theme-4.svg"
+        },
+        {
+          "title": "History and Civilisation",
+          "description": "Revisiting India's historical experiences and civilisational inheritance with fresh questions and perspectives.",
+          "icon": "/assets/aif-theme-5.svg"
+        }
+      ],
+      "paragraphs": [
+        "<p>These themes are indicative rather than exhaustive. The Fellowship welcomes original ideas that cut across conventional disciplinary boundaries.</p>"
+      ]
+    },
+    {
+      "id": "projects",
+      "type": "projects",
+      "heading": "Our <em>Projects</em> and Fellows",
+      "paragraphs": [
+        "<p>Explore the original works emerging from the inaugural cohort of the Accelerating India Fellowship and the thinkers behind them.</p>"
+      ],
+      "projects": [
+        {
+          "title": "State Leadership under Modi",
+          "summary": "Investigating the rise and political impact of regional BJP leaders and their distinct contributions to India's evolving political landscape since 2014.",
+          "author": "Soumyadeep Chowdhury",
+          "bio": "Assistant Professor of Political Science at Adamas University and Vice President and Head of Academics at the International Association for Political Science Students. His research specialises in Indian democracy and politics."
+        },
+        {
+          "title": "Madhuravijayam and the Legacy of Vijayanagara",
+          "summary": "Reinterpreting the Vijayanagara conquest of Madurai through Queen Gangadevi's Madhuravijayam, examining the empire's civilisational vision and cultural renewal.",
+          "author": "Jay Vardhan Singh",
+          "bio": "Historian and popular public communicator with a PhD in Indian History from Jawaharlal Nehru University. His research explores religious identities, memory and belonging in pre-medieval India."
+        },
+        {
+          "title": "Raising Olympians – Making India a Sports Superpower",
+          "summary": "Examining the cultural, institutional and policy transformations required to establish India as a global sporting powerhouse.",
+          "author": "Atreyee Sengupta",
+          "bio": "PhD candidate and UGC Senior Research Fellow at the School of International Studies, Jawaharlal Nehru University. Her research focuses on sports, geopolitics, global political economy and the governance of world football."
+        },
+        {
+          "title": "Recontextualising Savarkar",
+          "summary": "Offering a fresh intellectual biography of Savarkar through the interconnected themes of freedom, revolution, nationhood and war.",
+          "author": "Apratim Tripathi",
+          "bio": "Independent researcher specialising in modern Indian history and the revolutionary movement, with extensive archival research on Savarkar. His writings have appeared in Swarajya and Indica Today."
+        },
+        {
+          "title": "The Third Pole",
+          "summary": "Documenting the Himalayan ecological crisis through an interdisciplinary journey combining climate science, photography, local knowledge and human stories.",
+          "author": "Suraj Dalal",
+          "bio": "Explorer, photographer and climate technology researcher working at the intersection of machine learning, environmental science and traditional knowledge systems."
+        },
+        {
+          "title": "Whispers in the Storm",
+          "summary": "Reimagining the future of Indian cinema by examining its technological transformation, the emergence of new filmmaking centres and the possibilities of Indo-futurism.",
+          "author": "Akshay Singh and Kamal Swaroop",
+          "bio": "Akshay Singh is a filmmaker, writer-producer of acclaimed independent films and a BAFTA Breakthrough India honoree. Kamal Swaroop is a National Film Award-winning filmmaker and writer, best known for his cult classic Om-Dar-B-Dar."
+        },
+        {
+          "title": "The Hindu Renaissance in 19th Century India",
+          "summary": "Rediscovering the overlooked thinkers and reformers of the nineteenth-century Hindu Renaissance whose ideas shaped modern India's cultural and intellectual awakening.",
+          "author": "Akshay Jog",
+          "bio": "An engineer by training, Akshay Jog is a writer, public speaker and author of several books on Savarkar, modern Indian history and nationalist thought."
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "type": "iconCards",
+      "heading": "How the <em>fellowship</em> supports writers",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "Intellectual mentorship",
+          "description": "Mentorship supports Fellows as they develop their book projects.",
+          "image": "/assets/Governance-Understanding.svg"
+        },
+        {
+          "title": "Editorial guidance",
+          "description": "Editorial guidance helps Fellows turn promising ideas into substantial written works.",
+          "image": "/assets/Public-Policy.svg"
+        },
+        {
+          "title": "Independent research",
+          "description": "Fellows undertake independent research on their chosen subjects.",
+          "image": "/assets/Institutional-Awareness-1.svg"
+        },
+        {
+          "title": "Writing a manuscript",
+          "description": "Fellows work toward a completed manuscript over the course of the year.",
+          "image": "/assets/Leadership-Engagement-icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "heading",
+      "heading": "Programme <em>structure</em>",
+      "paragraphs": [
+        "<p>The Fellowship follows a hybrid format, combining virtual engagement with up to two months of in-person activities, including orientation, workshops and mentorship sessions.</p>"
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "section-8722b28",
+      "type": "learning",
+      "heading": "From an idea to a <em>book</em>",
+      "paragraphs": [],
+      "image": "/assets/programme-structure.jpg",
+      "cards": [
+        {
+          "title": "Original ideas",
+          "description": "Develop an original idea, argument or question concerning India.",
+          "icon": "/assets/icon-4590762c9e.svg"
+        },
+        {
+          "title": "Book proposal",
+          "description": "Outline the central idea, chapter structure and plan for finishing the manuscript.",
+          "icon": "/assets/icon-032fecaf7b.svg"
+        },
+        {
+          "title": "Research and writing",
+          "description": "Carry out independent research and writing on the chosen subject.",
+          "icon": "/assets/icon-8dcbc72f7b.svg"
+        },
+        {
+          "title": "Editorial development",
+          "description": "Use intellectual mentorship and editorial guidance to develop the work.",
+          "icon": "/assets/icon-10ad35d246.svg"
+        }
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "section-dca2303",
+      "type": "photoCards",
+      "heading": "What the <em>fellowship</em><br> focuses On",
+      "paragraphs": [
+        "<div>Participants engage in interactive learning environments designed around institutional understanding<br> and real-world governance perspectives.</div>"
+      ],
+      "cards": [
+        {
+          "title": "Orientation",
+          "description": "Meet the cohort and begin developing the project.",
+          "image": "/assets/workshops-discussions.jpg"
+        },
+        {
+          "title": "Workshops",
+          "description": "Participate in workshops as part of the hybrid format.",
+          "image": "/assets/institutional-exposure.jpg"
+        },
+        {
+          "title": "Mentorship",
+          "description": "Develop the work with support from mentors.",
+          "image": "/assets/collaborative-learning.jpg"
+        },
+        {
+          "title": "Writing and research",
+          "description": "Progress toward a completed manuscript through independent research and writing.",
+          "image": "/assets/real-World-perspective.jpg"
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "type": "eligibility",
+      "heading": "Who Should <em>Apply</em>?",
+      "paragraphs": [
+        "<p>The Fellowship is intended for intellectually ambitious individuals who have an original idea, argument or question concerning India and wish to develop it into a substantial written work.</p>"
+      ],
+      "image": "/assets/who-can-apply.jpg",
+      "subheading": "What we look for",
+      "details": [
+        "<ul><li>A deep and sustained interest in their chosen subject.</li><li>Originality of thought and clarity of intellectual purpose.</li><li>The ability to undertake independent research and writing.</li><li>An ambition to contribute to public understanding beyond narrow disciplinary or professional audiences.</li><li>The commitment necessary to develop a book-length work over the course of the Fellowship.</li></ul>",
+        "<p>Applicants may come from diverse academic, professional and intellectual backgrounds.</p>"
+      ]
+    },
+    {
+      "id": "process",
+      "type": "steps",
+      "heading": "Application <em>process</em>",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "Submit a proposal",
+          "description": "Applicants are required to submit a book proposal of 3,000–5,000 words, outlining the central idea, proposed chapter structure and roadmap for completing the manuscript, along with a writing sample.",
+          "icon": "/assets/icon-9a21bdcfa1.svg"
+        },
+        {
+          "title": "Proposal review",
+          "description": "Selection is based on the originality and relevance of the proposal, feasibility of the project, quality of writing and the applicant's commitment.",
+          "icon": "/assets/icon-378c27f201.svg"
+        },
+        {
+          "title": "Shortlisted interviews",
+          "description": "Shortlisted applicants are invited for an interview.",
+          "icon": "/assets/icon-66afab45ac.svg"
+        }
+      ]
+    },
+    {
+      "id": "section-e33a582",
+      "type": "heading",
+      "heading": "What <em>Fellows</em> gain",
+      "paragraphs": [
+        "<p>Each Fellow receives a grant of ₹12 lakh, comprising a monthly stipend of ₹80,000 for twelve months and a final payment of ₹2.4 lakh upon submission of the completed manuscript. Additional travel grants may be considered at the discretion of the Fellowship.</p>"
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "section-1569e32",
+      "type": "learning",
+      "heading": "<em>Outcomes</em>",
+      "paragraphs": [],
+      "image": "/assets/what-participants-gain.jpg",
+      "cards": [
+        {
+          "title": "A book-length work",
+          "description": "Develop an original manuscript about India.",
+          "icon": "/assets/icon-09d98cb01c.svg"
+        },
+        {
+          "title": "Editorial guidance",
+          "description": "Receive editorial support as the manuscript develops.",
+          "icon": "/assets/icon-7551c061ab.svg"
+        },
+        {
+          "title": "Intellectual mentorship",
+          "description": "Work with mentors as the research and writing progress.",
+          "icon": "/assets/icon-798d7c4b75.svg"
+        },
+        {
+          "title": "Institutional support",
+          "description": "Receive institutional backing to pursue a substantive written project.",
+          "icon": "/assets/icon-28a5426500.svg"
+        }
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "faqs",
+      "type": "faqs",
+      "heading": "Frequently<br> asked <em>questions</em>",
+      "paragraphs": [],
+      "image": "/assets/faq.jpg",
+      "items": [
+        {
+          "question": "What is the Accelerating India Fellowship?",
+          "answer": "<p>A one-year book fellowship supporting individuals in researching and writing original works that contribute to India's intellectual and developmental journey.</p>"
+        },
+        {
+          "question": "What is the financial support offered under the Fellowship?",
+          "answer": "<p>Each Fellow receives a grant of ₹12 lakh, comprising a monthly stipend of ₹80,000 for twelve months and a final payment of ₹2.4 lakh upon submission of the completed manuscript. Additional travel grants may be considered at the discretion of the Fellowship.</p>"
+        },
+        {
+          "question": "What are the eligibility criteria?",
+          "answer": "<p>Applicants must hold a master's degree or higher. Candidates with an undergraduate degree may be considered in exceptional cases.</p>"
+        },
+        {
+          "question": "Is the Fellowship residential?",
+          "answer": "<p>The Fellowship follows a hybrid format, combining virtual engagement with up to two months of in-person activities, including orientation, workshops and mentorship sessions.</p>"
+        },
+        {
+          "question": "Do I need to submit a completed manuscript to apply?",
+          "answer": "<p>No. Applicants are required to submit a book proposal of 3,000–5,000 words, outlining the central idea, proposed chapter structure and roadmap for completing the manuscript, along with a writing sample.</p>"
+        },
+        {
+          "question": "How are Fellows selected?",
+          "answer": "<p>Shortlisted applicants are invited for an interview. Selection is based on the originality and relevance of the proposal, feasibility of the project, quality of writing and the applicant's commitment.</p>"
+        },
+        {
+          "question": "Can I propose a project outside the listed thematic areas?",
+          "answer": "<p>Yes. AIF welcomes interdisciplinary projects and original proposals that contribute meaningfully to the understanding of India and its future.</p>"
+        },
+        {
+          "question": "When do applications open?",
+          "answer": "<p>Application announcements for upcoming cohorts will be communicated through our website and newsletter. We recommend you <a href=\"https://www.acceleratingindia.co.in/subscribe\">subscribe to our newsletter</a> for swift updates.</p>"
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "type": "cta",
+      "heading": "Follow the <em>Fellowship</em>",
+      "paragraphs": [
+        "<p>Application announcements for upcoming cohorts will be communicated through our website and newsletter.</p>"
+      ],
+      "image": "/assets/mf-applyBg-scaled.webp",
+      "buttons": [
+        {
+          "label": "Subscribe to our newsletter",
+          "href": "https://www.acceleratingindia.co.in/subscribe"
+        }
+      ]
+    }
+  ],
+  "theme": "aif"
+}

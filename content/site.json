@@ -1,0 +1,887 @@
+{
+  "name": "PPGF",
+  "logo": "/assets/logo-1.svg",
+  "favicon": "/assets/ppgf-identity-stamp.svg",
+  "source": "https://ppgfoundation.in/",
+  "capturedAt": "2026-12-01",
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about-us/"
+    },
+    {
+      "label": "ICPC Internship",
+      "href": "/introductory-course-to-political-consulting/"
+    },
+    {
+      "label": "Accelerating India Fellowship",
+      "href": "/accelerating-india-fellowship/"
+    },
+    {
+      "label": "Mookerjee Fellowship",
+      "href": "/mookerjee-fellowship/"
+    }
+  ],
+  "footer": {
+    "heading": "POLICY, POLITICS AND GOVERNANCE FOUNDATION",
+    "description": "The Policy, Politics and Governance Foundation (PPGF) exists to build the human capital that India's policy, politics and governance machinery needs. Through structured programmes, practical exposure and institutional engagement, PPGF identifies, trains, places and nurtures young talent for India's political, policy and public-intellectual work.",
+    "contactHeading": "Inquiries",
+    "email": "updates@ppgf.in",
+    "copyright": "© 2026 Policy, Politics and Governance Foundation",
+    "sourceDesignCredit": {
+      "label": "Designed & Developed By equalz",
+      "href": "https://equalz.digital/"
+    },
+    "background": "/assets/footerBg-scaled.webp",
+    "logo": "/assets/ppgf-identity-horizontal.svg",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/company/75441612",
+        "icon": "/assets/social-linkedin.svg"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/ppgf_india/",
+        "icon": "/assets/social-instagram.svg"
+      },
+      {
+        "label": "X",
+        "href": "https://x.com/PPGFIndia",
+        "icon": "/assets/social-x.svg"
+      }
+    ],
+    "quickLinks": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us/"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog/"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact-us/"
+      }
+    ]
+  },
+  "forms": {
+    "contactEndpoint": null
+  },
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter",
+    "note": "Staging uses Adobe Obviously Variable for display headings. Inter is the local fallback; connect a licensed Adobe font kit to restore that exact face."
+  },
+  "fellows": [
+    {
+      "title": "Abhinav Narta",
+      "year": 2023,
+      "image": "/assets/fellows/2023-05.webp",
+      "archive": true,
+      "summary": "A law graduate with postgraduate training in intellectual property and technology law."
+    },
+    {
+      "title": "Ananya Vinod",
+      "year": 2023,
+      "image": "/assets/fellows/2023-07.webp",
+      "archive": true,
+      "summary": "Learned about campaign communications and strategy while working in a minister’s office."
+    },
+    {
+      "title": "Archana M",
+      "year": 2023,
+      "image": "/assets/fellows/2023-10.webp",
+      "archive": true,
+      "summary": "Gained experience with public grievance handling and legislative work."
+    },
+    {
+      "title": "Aryaman Pathak",
+      "year": 2023,
+      "image": "/assets/fellows/2023-18.webp",
+      "archive": true,
+      "summary": "Worked on political strategy in Tarun Chugh’s office."
+    },
+    {
+      "title": "Ashish Mishra",
+      "year": 2023,
+      "image": "/assets/fellows/2023-15.webp",
+      "archive": true,
+      "summary": "Studied political science and worked in development before joining the fellowship."
+    },
+    {
+      "title": "Diksha Bohra",
+      "year": 2023,
+      "image": "/assets/fellows/2023-09.webp",
+      "archive": true,
+      "summary": "Joined the fellowship to explore policy and political work from several perspectives."
+    },
+    {
+      "title": "Hardik Bhatnagar",
+      "year": 2023,
+      "image": "/assets/fellows/2023-21.webp",
+      "archive": true,
+      "summary": "Entered political and policy work through the fellowship shortly after college."
+    },
+    {
+      "title": "Mehak Yadav",
+      "year": 2023,
+      "image": "/assets/fellows/2023-20.webp",
+      "archive": true,
+      "summary": "Worked in Baijayant Jay Panda’s parliamentary office and supervised a women’s outreach initiative."
+    },
+    {
+      "title": "Mrunmayee Paralikar",
+      "year": 2023,
+      "image": "/assets/fellows/2023-27.webp",
+      "archive": true,
+      "summary": "Studied political science and worked in education before moving into policy work."
+    },
+    {
+      "title": "Mukesh Bisane",
+      "year": 2023,
+      "image": "/assets/fellows/2023-26.webp",
+      "archive": true,
+      "summary": "Brought research and development-sector experience to an interest in politics and policy."
+    },
+    {
+      "title": "Omkar Arora",
+      "year": 2023,
+      "image": "/assets/fellows/2023-22.webp",
+      "archive": true,
+      "summary": "Gained experience in a Chief Minister’s office after training across multiple policy areas."
+    },
+    {
+      "title": "Pushyamitra Joshi",
+      "year": 2023,
+      "image": "/assets/fellows/2023-13.webp",
+      "archive": true,
+      "summary": "Came from a STEM background and used the fellowship to explore politics and policy practice."
+    },
+    {
+      "title": "Ravi Kumar Sogarwal",
+      "year": 2023,
+      "image": "/assets/fellows/2023-25.webp",
+      "archive": true,
+      "summary": "Used the fellowship to learn firsthand about political work."
+    },
+    {
+      "title": "Reeva Godara",
+      "year": 2023,
+      "image": "/assets/fellows/2023-08.webp",
+      "archive": true,
+      "summary": "Worked in the Haryana Chief Minister’s Office and learned about political communication and leadership."
+    },
+    {
+      "title": "Ronak Pawar",
+      "year": 2023,
+      "image": "/assets/fellows/2023-19.webp",
+      "archive": true,
+      "summary": "Gained experience in public leadership and governance through C. R. Patil’s office."
+    },
+    {
+      "title": "Sakshi Kapoor",
+      "year": 2023,
+      "image": "/assets/fellows/2023-23.webp",
+      "archive": true,
+      "summary": "Gained practical exposure to politics and governance through a minister’s office."
+    },
+    {
+      "title": "Sankarshana K K",
+      "year": 2023,
+      "image": "/assets/fellows/2023-11.webp",
+      "archive": true,
+      "summary": "Moved from investment and custody banking toward public policy."
+    },
+    {
+      "title": "Shivansh Nagpal",
+      "year": 2023,
+      "image": "/assets/fellows/2023-16.webp",
+      "archive": true,
+      "summary": "Interested in technology, climate policy and governance."
+    },
+    {
+      "title": "Shivesh Kumar Amit",
+      "year": 2023,
+      "image": "/assets/fellows/2023-01.webp",
+      "archive": true,
+      "summary": "Studied political science and used the fellowship to deepen his understanding of Indian politics and policymaking."
+    },
+    {
+      "title": "Shubham Kumar",
+      "year": 2023,
+      "image": "/assets/fellows/2023-24.webp",
+      "archive": true,
+      "summary": "A Jawaharlal Nehru University graduate interested in how policy is implemented."
+    },
+    {
+      "title": "Shubham Rai",
+      "year": 2023,
+      "image": "/assets/fellows/2023-17.webp",
+      "archive": true,
+      "summary": "Used the fellowship to put an interest in politics and policy into practice."
+    },
+    {
+      "title": "Tejaswi Singh",
+      "year": 2023,
+      "image": "/assets/fellows/2023-12.webp",
+      "archive": true,
+      "summary": "Studied history at Delhi University before joining the fellowship."
+    },
+    {
+      "title": "Ujjwal Singh",
+      "year": 2023,
+      "image": "/assets/fellows/2023-03.webp",
+      "archive": true,
+      "summary": "Joined to learn parliamentary work firsthand and observe the 2024 Lok Sabha election cycle."
+    },
+    {
+      "title": "Utsav Utkrisht",
+      "year": 2023,
+      "image": "/assets/fellows/2023-04.webp",
+      "archive": true,
+      "summary": "Gained first-hand experience of Lok Sabha election work in Sunil Bansal’s office."
+    },
+    {
+      "title": "Vaishali Sukhija",
+      "year": 2023,
+      "image": "/assets/fellows/2023-14.webp",
+      "archive": true,
+      "summary": "Joined to understand how political and public policy institutions work."
+    },
+    {
+      "title": "Yadukrishna C S",
+      "year": 2023,
+      "image": "/assets/fellows/2023-06.webp",
+      "archive": true,
+      "summary": "A fellow from Kerala with a longstanding interest in politics and public policy."
+    },
+    {
+      "title": "Yashvi Rana",
+      "year": 2023,
+      "image": "/assets/fellows/2023-02.webp",
+      "archive": true,
+      "summary": "Worked in Poonam Mahajan’s parliamentary office during the fellowship."
+    },
+    {
+      "title": "Abhijeet Singh Kushwah",
+      "year": 2024,
+      "image": "/assets/fellows/2024-47.webp",
+      "archive": true,
+      "summary": "Analysed audit reports to study fiscal governance and accountability."
+    },
+    {
+      "title": "Anand Sinha",
+      "year": 2024,
+      "image": "/assets/fellows/2024-28.webp",
+      "archive": true,
+      "summary": "Explored how politics and policy connect from the polling booth to the national level."
+    },
+    {
+      "title": "Anirudh Badoni",
+      "year": 2024,
+      "image": "/assets/fellows/2024-30.webp",
+      "archive": true,
+      "summary": "Explored governance, international relations and political economy through the fellowship."
+    },
+    {
+      "title": "Bharati Agarwal",
+      "year": 2024,
+      "image": "/assets/fellows/2024-34.webp",
+      "archive": true,
+      "summary": "Developed practical tools for understanding political and policy work."
+    },
+    {
+      "title": "Dazy Sabharwal",
+      "year": 2024,
+      "image": "/assets/fellows/2024-45.webp",
+      "archive": true,
+      "summary": "Holds a master’s in political science and explored economics, history and international affairs during the fellowship."
+    },
+    {
+      "title": "Disha Chauhan",
+      "year": 2024,
+      "image": "/assets/fellows/2024-40.webp",
+      "archive": true,
+      "summary": "Moved from postgraduate psychology into practical policymaking in a ministry office."
+    },
+    {
+      "title": "Harshwardhan",
+      "year": 2024,
+      "image": "/assets/fellows/2024-33.webp",
+      "archive": true,
+      "summary": "Joined to contribute to work on national issues."
+    },
+    {
+      "title": "Janya Vyas",
+      "year": 2024,
+      "image": "/assets/fellows/2024-43.webp",
+      "archive": true,
+      "summary": "An urban planner with an interest in public policy research."
+    },
+    {
+      "title": "Jithesh Krishnan Ramesh",
+      "year": 2024,
+      "image": "/assets/fellows/2024-50.webp",
+      "archive": true,
+      "summary": "A law graduate who worked on policy research, strategy and stakeholder engagement in a Union minister’s office."
+    },
+    {
+      "title": "Manan Goel",
+      "year": 2024,
+      "image": "/assets/fellows/2024-36.webp",
+      "archive": true,
+      "summary": "Built practical political consulting knowledge through the fellowship’s training."
+    },
+    {
+      "title": "Navamohana Krishnan S",
+      "year": 2024,
+      "image": "/assets/fellows/2024-49.webp",
+      "archive": true,
+      "summary": "Explored senior-level decision-making through a placement in a public leader’s office."
+    },
+    {
+      "title": "Nipun Kumar Srivastava",
+      "year": 2024,
+      "image": "/assets/fellows/2024-48.webp",
+      "archive": true,
+      "summary": "An advocate who gained experience working with government organisations and undertaking field visits."
+    },
+    {
+      "title": "Pallav Shrivastava",
+      "year": 2024,
+      "image": "/assets/fellows/2024-31.webp",
+      "archive": true,
+      "summary": "Interested in development and labour economics, technology policy and energy policy."
+    },
+    {
+      "title": "Pranjal Yadav",
+      "year": 2024,
+      "image": "/assets/fellows/2024-37.webp",
+      "archive": true,
+      "summary": "Came from a science background and worked on briefings and talking points in a leader’s office."
+    },
+    {
+      "title": "Rajwardhan Rana",
+      "year": 2024,
+      "image": "/assets/fellows/2024-29.webp",
+      "archive": true,
+      "summary": "An IIIT Surat alumnus with fellowship experience in legislative research and political intelligence."
+    },
+    {
+      "title": "Rakshita Malviya",
+      "year": 2024,
+      "image": "/assets/fellows/2024-32.webp",
+      "archive": true,
+      "summary": "Brought an interest in applying education to public problems."
+    },
+    {
+      "title": "Sahil Jindal",
+      "year": 2024,
+      "image": "/assets/fellows/2024-42.webp",
+      "archive": true,
+      "summary": "Moved from civil-service preparation into practical policy and political work."
+    },
+    {
+      "title": "Sarthak Sharma",
+      "year": 2024,
+      "image": "/assets/fellows/2024-41.webp",
+      "archive": true,
+      "summary": "Explored the functioning of political parties and the fundamentals of public policy."
+    },
+    {
+      "title": "Shantanu Misra",
+      "year": 2024,
+      "image": "/assets/fellows/2024-39.webp",
+      "archive": true,
+      "summary": "Supported an MP through parliamentary drafting and political consulting work."
+    },
+    {
+      "title": "Sumit Goswami",
+      "year": 2024,
+      "image": "/assets/fellows/2024-35.webp",
+      "archive": true,
+      "summary": "Worked on policy research and political consulting in Raj Bhushan Choudhary’s office."
+    },
+    {
+      "title": "Vaishnavi Gaur",
+      "year": 2024,
+      "image": "/assets/fellows/2024-46.webp",
+      "archive": true,
+      "summary": "A lawyer who gained public governance experience through work with the Commerce Ministry."
+    },
+    {
+      "title": "Vishnudath S",
+      "year": 2024,
+      "image": "/assets/fellows/2024-44.webp",
+      "archive": true,
+      "summary": "A public policy professional with training in international studies and economics."
+    },
+    {
+      "title": "Vivek Raj",
+      "year": 2024,
+      "image": "/assets/fellows/2024-38.webp",
+      "archive": true,
+      "summary": "Completed three months of training before working in the office of a senior national leader."
+    },
+    {
+      "title": "Aayush Kumar Mishra",
+      "year": 2025,
+      "image": "/assets/fellows/2025-22.webp",
+      "education": "Master's in Arts (Hindi), Jawaharlal Nehru University"
+    },
+    {
+      "title": "Abhigyan Pandey",
+      "year": 2025,
+      "image": "/assets/fellows/2025-19.webp",
+      "education": "MA (International Relations), South Asian University"
+    },
+    {
+      "title": "Abinesh R L",
+      "year": 2025,
+      "image": "/assets/fellows/2025-30.webp",
+      "education": "BE - Biomedical Engineering, Sri Ramakrishna Engineering College, Coimbatore"
+    },
+    {
+      "title": "Aditya Vikram Maheshwari",
+      "year": 2025,
+      "image": "/assets/fellows/2025-20.webp",
+      "education": "Chartered Accountant, ICAI Master's in Commerce, Devi Ahilya Vishwavidyalaya, Indore"
+    },
+    {
+      "title": "Ananya Dubey",
+      "year": 2025,
+      "image": "/assets/fellows/2025-09.webp",
+      "education": "B.A. (Hons) in Economics, Hindu College, Delhi University"
+    },
+    {
+      "title": "Aravindhan G",
+      "year": 2025,
+      "image": "/assets/fellows/2025-07.webp",
+      "education": "MA (International Relations) BA Political Science, Pondicherry University Government College, Coimbatore"
+    },
+    {
+      "title": "Archisman Bhattacharya",
+      "year": 2025,
+      "image": "/assets/fellows/2025-27.webp",
+      "education": "MA (Public Administration), Banaras Hindu University"
+    },
+    {
+      "title": "Avi Modi",
+      "year": 2025,
+      "image": "/assets/fellows/2025-24.webp",
+      "education": "B.Com., LLB, Gujarat National Law University, Gandhinagar"
+    },
+    {
+      "title": "Ayush Dubey",
+      "year": 2025,
+      "image": "/assets/fellows/2025-21.webp",
+      "education": "MA (Sociology), Barkatullah Vishwavidyalaya, Bhopal"
+    },
+    {
+      "title": "Channa Datta Naga Sai",
+      "year": 2025,
+      "image": "/assets/fellows/2025-35.webp",
+      "education": "B.Tech (Computer Science), Lovely Professional University"
+    },
+    {
+      "title": "Deba Prasad Nayak",
+      "year": 2025,
+      "image": "/assets/fellows/2025-08.webp",
+      "education": "PG Diploma in Journalism (English), Indian Institute of Mass Communication"
+    },
+    {
+      "title": "Dhwanii Pandit",
+      "year": 2025,
+      "image": "/assets/fellows/2025-25.webp",
+      "education": "PGP (Public Administration), IGNOU"
+    },
+    {
+      "title": "Gargi Chatterjee",
+      "year": 2025,
+      "image": "/assets/fellows/2025-28.webp",
+      "education": "PGP (Political Science), Lady Brabourne College, Kolkata"
+    },
+    {
+      "title": "Gudepu Ajith",
+      "year": 2025,
+      "image": "/assets/fellows/2025-04.webp",
+      "education": "Graduated in Production Engineering, Birla Institute of Technology, Mesra"
+    },
+    {
+      "title": "Harini Satish",
+      "year": 2025,
+      "image": "/assets/fellows/2025-05.webp",
+      "education": "BTech in Computer Science, Engineering and Data Science, Presidency University, Bengaluru"
+    },
+    {
+      "title": "Hetvi Sharma",
+      "year": 2025,
+      "image": "/assets/fellows/2025-13.webp",
+      "education": "B.A. LL.B (Hons), The Maharaja Sayajirao University of Baroda, Vadodara"
+    },
+    {
+      "title": "Hirak Jyoti Das",
+      "year": 2025,
+      "image": "/assets/fellows/2025-10.webp",
+      "education": "MA (Development Studies), NIT, Rourkela"
+    },
+    {
+      "title": "Lakkreddy Thukaram Reddy",
+      "year": 2025,
+      "image": "/assets/fellows/2025-33.webp",
+      "education": "Master's in International Relations, Geneva School of Diplomacy and International Relations"
+    },
+    {
+      "title": "Nikhil Sinha",
+      "year": 2025,
+      "image": "/assets/fellows/2025-26.webp",
+      "education": "B.Tech (Electronics and Electrical Engineering), Kalinga Institute of Industrial Technology"
+    },
+    {
+      "title": "Nishtha Pandey",
+      "year": 2025,
+      "image": "/assets/fellows/2025-15.webp",
+      "education": "Post Graduate in Sociology/M.A, University of Lucknow"
+    },
+    {
+      "title": "Pantham Sai Venkat",
+      "year": 2025,
+      "image": "/assets/fellows/2025-11.webp",
+      "education": "PGP (International Relations), Central University of Kerala"
+    },
+    {
+      "title": "Prateek Mundeja",
+      "year": 2025,
+      "image": "/assets/fellows/2025-32.webp",
+      "education": "PGP (Political Science), IGNOU"
+    },
+    {
+      "title": "Priya Maheshwari",
+      "year": 2025,
+      "image": "/assets/fellows/2025-03.webp",
+      "education": "Bachelor of Arts (Economics), School of Economics, DAVV Indore"
+    },
+    {
+      "title": "Rooplekha Dutta",
+      "year": 2025,
+      "image": "/assets/fellows/2025-31.webp",
+      "education": "MA (Economics), Savitribai Phule Pune University"
+    },
+    {
+      "title": "Sanskriti",
+      "year": 2025,
+      "image": "/assets/fellows/2025-06.webp",
+      "education": "BA.LLB (Hons.), GGSIPU, Delhi"
+    },
+    {
+      "title": "Sarath Sasidharan Kuppattil",
+      "year": 2025,
+      "image": "/assets/fellows/2025-12.webp",
+      "education": "PGP (History), University Of Hyderabad"
+    },
+    {
+      "title": "Sarish Shashikant Wadkar",
+      "year": 2025,
+      "image": "/assets/fellows/2025-23.webp",
+      "education": "PG Diploma in International Affairs and Diplomacy, IIGL, Delhi"
+    },
+    {
+      "title": "Sujata Shreekumar Nair",
+      "year": 2025,
+      "image": "/assets/fellows/2025-16.webp",
+      "education": "BA LLB, M.S Ramaiah College Of Law, Bengaluru"
+    },
+    {
+      "title": "Sumanyu Debata",
+      "year": 2025,
+      "image": "/assets/fellows/2025-14.webp",
+      "education": "Bachelor of Technology in Computer Science Engineering, Sambalpur University Institute of Information Technology"
+    },
+    {
+      "title": "Sushruta Batsya",
+      "year": 2025,
+      "image": "/assets/fellows/2025-18.webp",
+      "education": "Master's in Politics and International Relations, Central University of Punjab"
+    },
+    {
+      "title": "Susruth Sai Charith Aalla",
+      "year": 2025,
+      "image": "/assets/fellows/2025-34.webp",
+      "education": "Bachelor of Technology, Computer Science, Indian Institute of Information Technology, Kottayam"
+    },
+    {
+      "title": "Urmika Pandey",
+      "year": 2025,
+      "image": "/assets/fellows/2025-02.webp",
+      "education": "B. A. LL. B. (Hons.), Faculty of Law, University of Lucknow"
+    },
+    {
+      "title": "Varad Yogendra Joshi",
+      "year": 2025,
+      "image": "/assets/fellows/2025-29.webp",
+      "education": "B.L.S. LL.B., Government Law College, Mumbai"
+    },
+    {
+      "title": "Yash Agrawal",
+      "year": 2025,
+      "image": "/assets/fellows/2025-17.webp",
+      "education": "Post Graduate Diploma in English Journalism, Indian Institute of Mass Communication"
+    },
+    {
+      "title": "Aayush Rajpurohit",
+      "year": 2026,
+      "image": "/assets/fellows/2026-01.webp",
+      "education": "BA LLB (2021–2026) · Ideal Institute of Management and Technology School of Law"
+    },
+    {
+      "title": "Aditi Singh Rajput",
+      "year": 2026,
+      "image": "/assets/fellows/2026-02.webp",
+      "education": "Btech Electronics And Telecommunication Engineering (2019–2023) · Bhilai Institute Of Technology Durg"
+    },
+    {
+      "title": "Aishwarya Arora",
+      "year": 2026,
+      "image": "/assets/fellows/2026-03.webp",
+      "education": "BA (Final Year) · Maharani Sudarshan College, Maharaja Ganga Singh University (MGSU), Bikaner"
+    },
+    {
+      "title": "Akash Singh",
+      "year": 2026,
+      "image": "/assets/fellows/2026-04.webp",
+      "education": "Btech Computer Science Engineering (2019–2023) · Sambalpur University Institute Of Information Technology"
+    },
+    {
+      "title": "Aniket Ravindra Shinde",
+      "year": 2026,
+      "image": "/assets/fellows/2026-05.webp",
+      "education": "BA (2019–2022) · Fergusson College (2019–2022)"
+    },
+    {
+      "title": "Arghish Akolkar",
+      "year": 2026,
+      "image": "/assets/fellows/2026-06.webp",
+      "education": "BA LLB (2019–2024) · DES Navalmal Firodia (2019–2024)"
+    },
+    {
+      "title": "Arkadyuti Dutta",
+      "year": 2026,
+      "image": "/assets/fellows/2026-07.webp",
+      "education": "Bsc.Hons. in Advanced Networks And Cybersecurity (2023-2026) · Swami Vivekananda University, Kolkata"
+    },
+    {
+      "title": "Barnadeep Nath",
+      "year": 2026,
+      "image": "/assets/fellows/2026-08.webp",
+      "education": "B.A Hons. Political Science (2020–2023); M.A (2024 - 2026) · University Of Delhi; Indian Institute of Technology, Guwahati"
+    },
+    {
+      "title": "Darsh Gupta",
+      "year": 2026,
+      "image": "/assets/fellows/2026-09.webp",
+      "education": "BSc Hons. in Quantitative Economics And Data Science (2023–2026) · Birla Institute Of Technology Mesra (2023–2026)"
+    },
+    {
+      "title": "Debajyoti Chakraborty",
+      "year": 2026,
+      "image": "/assets/fellows/2026-10.webp",
+      "education": "BA LLB (2021–2026) · Ideal Institute of Management and Technology School of Law"
+    },
+    {
+      "title": "Deepnayana Sinha",
+      "year": 2026,
+      "image": "/assets/fellows/2026-11.webp",
+      "education": "B.A Hons. Political Science (2021-2024); M.A Political Science (2024 - 2026) · Kamala Nehru College, University Of Delhi; Department of Political Science, University of Delhi"
+    },
+    {
+      "title": "Dibyayan Das",
+      "year": 2026,
+      "image": "/assets/fellows/2026-12.webp",
+      "education": "BA History Hons. (2021–2024); Master Of Social Work (2024 - 2026) · Ramakrishna Mission Residential College (Autonomous), Narendrapur, Kolkata; National Institute of Technology Durgapur"
+    },
+    {
+      "title": "Era Sharma",
+      "year": 2026,
+      "image": "/assets/fellows/2026-13.webp",
+      "education": "Btech in Materials & Metallurgical Engineering (2022–2025) · Maulana Azad National Institute of Technology (MNIT)"
+    },
+    {
+      "title": "Geetika Pant",
+      "year": 2026,
+      "image": "/assets/fellows/2026-14.webp",
+      "education": "B.A Hons. in Political Science (2021–2024); M.A in Public Administration (2024 - 2026) · University Of Delhi; Banaras Hindu University"
+    },
+    {
+      "title": "Harveer Kaur Sandhu",
+      "year": 2026,
+      "image": "/assets/fellows/2026-15.webp",
+      "education": "B.A in Economics, History, Philosophy (2020–2023); M.A in Political Science (2024–2026) · Panjab University Chandigarh; IGNOU"
+    },
+    {
+      "title": "Hirak Roy Chowdhury",
+      "year": 2026,
+      "image": "/assets/fellows/2026-16.webp",
+      "education": "BA Honors In Political Science (2020–2023); MA Political Science (2024–2026) · St Xaviers College Kolkata (2024–2026); Asutosh College (2020–2023)"
+    },
+    {
+      "title": "Kanishk Sudhir Ramchandra",
+      "year": 2026,
+      "image": "/assets/fellows/2026-17.webp",
+      "education": "B.A in Liberal Arts(2021-2024); MSc. International Relations (2024 - 2025) · Christ University, Bengaluru; Nanyang Technological University, Singapore"
+    },
+    {
+      "title": "Kshitij Jagdish Tapdiya",
+      "year": 2026,
+      "image": "/assets/fellows/2026-18.webp",
+      "education": "BA 2022 - 2025) · Sri Aurobindo College, University Of Delhi"
+    },
+    {
+      "title": "Madhav Gupta",
+      "year": 2026,
+      "image": "/assets/fellows/2026-19.webp",
+      "education": "BA in Economics & Political Science (2021–2024) · Sri Guru Tegh Bahadur Khalsa College, University of Delhi"
+    },
+    {
+      "title": "Monojeet Dey",
+      "year": 2026,
+      "image": "/assets/fellows/2026-20.webp",
+      "education": "MA in political science (2024–2026) · University Of Hyderabad (2024–2026)"
+    },
+    {
+      "title": "Nandini Das",
+      "year": 2026,
+      "image": "/assets/fellows/2026-21.webp",
+      "education": "BA Political Science Hons (2021–2024); MA in Political Science (2024 - 2026) · Lady Shri Ram College For Women, University Of Delhi; University of Hyderabad"
+    },
+    {
+      "title": "Pawan Madhao Diwale",
+      "year": 2026,
+      "image": "/assets/fellows/2026-22.webp",
+      "education": "Btech Civil Engineering (2020–2024) · Shri Ramdeobaba College Of Engineering And Management (2020–2024)"
+    },
+    {
+      "title": "Payas Virmani",
+      "year": 2026,
+      "image": "/assets/fellows/2026-23.webp",
+      "education": "BBA. LLB. (2020-2025) · University School Of Law And Legal Studies GGSIPU"
+    },
+    {
+      "title": "Pranjal Srivastav",
+      "year": 2026,
+      "image": "/assets/fellows/2026-24.webp",
+      "education": "BA LLB (2020–2025); Arbitration (2025–2026) · University Of Lucknow (2020–2025); National Law School Of India University (2025–2026)"
+    },
+    {
+      "title": "Pranoy Baruah",
+      "year": 2026,
+      "image": "/assets/fellows/2026-25.webp",
+      "education": "MA Political Science(2024–2026); BA Hons. Political Science(2021–2024) · Department Of Political Science University Of Delhi (2024–2026); Hindu College University Of Delhi (2021–2024)"
+    },
+    {
+      "title": "Prasade Harsh Pravin",
+      "year": 2026,
+      "image": "/assets/fellows/2026-26.webp",
+      "education": "MA Social Science (2023–2025); BE Computer Engineering (2019–2023) · Tilak Maharashtra Vidyapeeth; PES Modern College Of Engineering"
+    },
+    {
+      "title": "Prayaga Venkata Rama Vinayak",
+      "year": 2026,
+      "image": "/assets/fellows/2026-27.webp",
+      "education": "BSc. Design And Computing (2021–2025) · Bits Pilani (2021–2025)"
+    },
+    {
+      "title": "Ranveer Sharma",
+      "year": 2026,
+      "image": "/assets/fellows/2026-28.webp",
+      "education": "B.A Hons. Economics (2023–2026) · Madras School of Economics"
+    },
+    {
+      "title": "Rohan Reddy",
+      "year": 2026,
+      "image": "/assets/fellows/2026-29.webp",
+      "education": "Btech Computer Science Engineering (2020–2024) · IIITH"
+    },
+    {
+      "title": "Satyam Sanjay Gawali",
+      "year": 2026,
+      "image": "/assets/fellows/2026-30.webp",
+      "education": "B.A English Literature (2019–2022) · Modern College Of Arts Commerce And Science"
+    },
+    {
+      "title": "Sayna Khaneja",
+      "year": 2026,
+      "image": "/assets/fellows/2026-31.webp",
+      "education": "BCom Hons (2020–2023); MCom (2023–2025) · Ramanujan College Delhi University (2020–2023), Swami Vivekanand Subharti University (2023–2025)"
+    },
+    {
+      "title": "Shan Gupta",
+      "year": 2026,
+      "image": "/assets/fellows/2026-32.webp",
+      "education": "B.A. English (2019–2022); PG Diploma English Journalism (2023-2024) · GGSIPU; IIMA"
+    },
+    {
+      "title": "Siddhant Sanjay Dubey",
+      "year": 2026,
+      "image": "/assets/fellows/2026-33.webp",
+      "education": "Bachelor Of Management Studies (2021–2024) · DG Ruparel College Mumbai University"
+    },
+    {
+      "title": "Siddhartha",
+      "year": 2026,
+      "image": "/assets/fellows/2026-34.webp",
+      "education": "B.A. Honors. Political Science (20221 - 2024), M.A. Political Science (2024–2026) · University Of Delhi, University Of Delhi; ARSD College"
+    },
+    {
+      "title": "Sreenivasan K",
+      "year": 2026,
+      "image": "/assets/fellows/2026-35.webp",
+      "education": "BE Aeronautical Engineering (2018–2022); M.A Political Science & International Relations (2024–2026) · Kumaraguru College Of Technology; Delhi University"
+    },
+    {
+      "title": "Srinithya Edupuganti",
+      "year": 2026,
+      "image": "/assets/fellows/2026-36.webp",
+      "education": "B.A Hons. Economics NEP (2022–2026) · Atma Ram Sanatan Dharma College University Of Delhi"
+    },
+    {
+      "title": "Sukanya Nema",
+      "year": 2026,
+      "image": "/assets/fellows/2026-37.webp",
+      "education": "BA LLB Hons. Constitutional Law (2020-2025); LLM (2025-2026) · Dharmashastra National Law University; Indian Law Institute"
+    },
+    {
+      "title": "Swadha Narayan",
+      "year": 2026,
+      "image": "/assets/fellows/2026-39.webp",
+      "education": "BA. LLB (2021-2026) · Symbiosis Law School Noida"
+    },
+    {
+      "title": "Swayam Kane",
+      "year": 2026,
+      "image": "/assets/fellows/2026-38.webp",
+      "education": "BA Economics (2023–2026) · Sies College Of Arts Science And Commerce"
+    },
+    {
+      "title": "Tarun Tapan Das",
+      "year": 2026,
+      "image": "/assets/fellows/2026-40.webp",
+      "education": "BSc. Information Technology (2020–2023); PG Diploma Digital Media (2023–2024) · Somaiya Vidyavihar University (2020–2023); Indian Institute Of Mass Communication (2023–2024)"
+    },
+    {
+      "title": "Vedansh Nahar",
+      "year": 2026,
+      "image": "/assets/fellows/2026-41.webp",
+      "education": "Christ University; Indian School Of Public Policy · Mass Communication And Journalism (2022–2025); PG Program Public Policy (2025–2026)"
+    }
+  ]
+}

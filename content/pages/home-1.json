@@ -1,0 +1,219 @@
+{
+  "title": "Home 1",
+  "route": "/home-1/",
+  "sections": [
+    {
+      "id": "home-hero",
+      "type": "homeHero",
+      "heading": "Policy, politics &amp; governance for the <em>next generation</em>",
+      "paragraphs": [
+        "PPGF is the bridge between ambitious students and real-world statecraft. We build the scaffolding, mentorship, and networks that let young Indians shape public systems."
+      ],
+      "image": "/assets/PPGFBanner_7.jpeg",
+      "video": "/assets/PPGFBanner.mp4",
+      "buttons": [
+        {
+          "href": "/programmes/",
+          "label": "Explore programmes"
+        },
+        {
+          "href": "/about-us/",
+          "label": "About us"
+        }
+      ]
+    },
+    {
+      "type": "photoCards",
+      "id": "home-1-events",
+      "heading": "",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "Professor Himanshu Rai, Director IIM Indore, addressing Mookerjee Fellows at an interactive event",
+          "image": "/assets/img2.webp"
+        },
+        {
+          "title": "Mookerjee Fellows of the 2023-24 cohort on a visit to the parliament.",
+          "image": "/assets/img1-1.webp"
+        }
+      ]
+    },
+    {
+      "id": "section-daabd8e",
+      "heading": "Inside India's <em>Decision-Making Ecosystem</em>",
+      "paragraphs": [
+        "Gain direct exposure to policymakers, governance institutions, and political leadership while developing the skills required to contribute meaningfully to public life."
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/mookerjee-fellowship/",
+          "label": "Apply Now"
+        }
+      ],
+      "reverse": false
+    },
+    {
+      "id": "section-e92d55c",
+      "heading": "About <em>PPGF</em>",
+      "paragraphs": [
+        "<p>The Policy, Politics and Governance Foundation (PPGF) prepares the next generation of leaders by creating meaningful opportunities to engage with India’s policy, political, and governance ecosystem.<br>Through fellowships, internships, and intellectual initiatives, participants gain practical exposure to institutions, decision-making processes, and public leadership.<br>Our programs bridge the gap between academic learning and real-world governance, helping participants understand how ideas become policy and how institutions shape national development.</p>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/about-us/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": false,
+      "subheading": "Building Pathways Into Public Leadership",
+      "background": "/assets/grapics.webp"
+    },
+    {
+      "id": "section-096ebf4",
+      "heading": "Our <em>Flagship</em> Programmes",
+      "paragraphs": [
+        "Every journey into public leadership begins differently. Some seek to work alongside policymakers, others are drawn to political strategy, while some are driven by research and ideas. PPGF’s flagship programs offer distinct pathways that combine learning, mentorship, and practical exposure to help participants navigate India’s policy, political, and governance ecosystem."
+      ],
+      "type": "heading",
+      "tone": "gray"
+    },
+    {
+      "id": "section-24bd1be",
+      "heading": "<em>Mookerjee</em> Fellowship (MF)",
+      "paragraphs": [
+        "<p><strong>Experience governance from the inside.</strong><br>Gain direct exposure to policymakers, governance institutions, and public leadership while developing the analytical and practical skills required to understand how decisions shape society.</p>",
+        "<ul>\n<li>Institutional Exposure</li>\n<li>Policy Research</li>\n<li>Governance Engagement</li>\n<li>Leadership Development</li>\n</ul>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/mookerjee-fellowship/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": false,
+      "image": "/assets/home_mf.webp",
+      "tone": "rose"
+    },
+    {
+      "id": "section-1ad5beb",
+      "heading": "<em>Accelerating India</em> Fellowship",
+      "paragraphs": [
+        "<strong>Ideas that shape the future.</strong><br>\nDesigned for researchers and thinkers, this fellowship supports meaningful work on politics, governance, public policy, and institutional development through mentorship and intellectual engagement.",
+        "<ul><li>Policy Research</li><li>Long-Form Writing</li><li>Thought Leadership</li><li>Expert Mentorship</li></ul>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/accelerating-india-fellowship/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": true,
+      "image": "/assets/home_aif.webp",
+      "tone": "blush"
+    },
+    {
+      "id": "section-c69102a",
+      "heading": "<em>ICPC</em>",
+      "paragraphs": [
+        "<strong>Understand the strategy behind politics.</strong><br>\nExplore the worlds of political consulting, campaign management, governance research, and public communication through structured learning and practical assignments.",
+        "<ul><li>Political Consulting</li><li>Campaign Strategy</li><li>Public Messaging</li><li>Governance Research</li></ul>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/introductory-course-to-political-consulting/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": false,
+      "image": "/assets/home_icpc.webp",
+      "tone": "gold"
+    },
+    {
+      "id": "section-3a6389a",
+      "heading": "From Participants To <em>Practitioners</em>",
+      "paragraphs": [
+        "What begins as curiosity about policy, politics, or governance often evolves into a meaningful contribution to public life. Meet the alumni who are transforming knowledge into leadership and shaping India’s future from within its institutions."
+      ],
+      "type": "alumni"
+    },
+    {
+      "id": "section-2d2dc6e",
+      "heading": "<em>Insights</em> From The Policy Ecosystem",
+      "paragraphs": [
+        "Explore discussions, essays, interviews, and expert perspectives examining the institutions, ideas, and public debates shaping India’s future.\nStay informed through thoughtful analysis and conversations from practitioners, researchers, and policy leaders."
+      ],
+      "type": "heading",
+      "background": "/assets/grapics.webp"
+    },
+    {
+      "id": "section-d2ec3dd",
+      "heading": "",
+      "paragraphs": [],
+      "type": "articles",
+      "carousel": true,
+      "articles": [
+        {
+          "title": "India’s First Coal Exchange: Key to Enhance Market Transparency",
+          "href": "/indias-first-coal-exchange-key-to-enhance-market-transparency/",
+          "image": "/assets/home_blog1.webp",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "Cleared for Takeoff: Bharat’s Journey to Aviation Supremacy",
+          "href": "/cleared-for-takeoff-bharats-journey-to-aviation-supremacy/",
+          "image": "/assets/home_blog2.webp",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "India Hosting the Olympics",
+          "href": "/india-hosting-the-olympics/",
+          "image": "/assets/home_blog3.webp",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "Rising East: BJP’s Northeast Success Story",
+          "href": "/rising-east-bjps-northeast-success-story/",
+          "image": "/assets/home_blog4.webp",
+          "date": "2026-07-04"
+        }
+      ]
+    },
+    {
+      "id": "stay-connected",
+      "type": "heading",
+      "heading": "Stay <em>Connected</em> To The Ecosystem",
+      "paragraphs": []
+    },
+    {
+      "id": "section-742d97d",
+      "heading": "Stay <em>Connected</em> To The Ecosystem",
+      "paragraphs": [],
+      "type": "featureCards",
+      "cards": [
+        {
+          "title": "Workshops",
+          "description": "Weekend deep-dives with sitting MPs, election strategists and bureaucrats.",
+          "image": "/assets/presentation.svg",
+          "background": "/assets/img_workshops.jpg"
+        },
+        {
+          "title": "Testimonials",
+          "description": "PPGF didn't teach me policy — it put me inside the room where policy gets written.",
+          "image": "/assets/Testimonials-1.svg",
+          "background": "/assets/testimonials.webp"
+        },
+        {
+          "title": "X Forum",
+          "description": "Daily threads, weekly Spaces, monthly debates with the PPGF network.",
+          "image": "/assets/X-Forum-1.svg",
+          "background": "/assets/img_X-forum.jpg"
+        }
+      ]
+    }
+  ]
+}

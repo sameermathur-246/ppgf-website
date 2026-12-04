@@ -1,0 +1,48 @@
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184.9 184.9">
+  <defs>
+    <style>
+      .plpathOne, .plpathTwo { fill: none;} 
+      .plpathTwo, .cls-2 { stroke: #fff; stroke-linecap: round; stroke-linejoin: round;stroke-width: 3px; } 
+      #Layer_1-2 { animation: plantFloat 3s ease-in-out infinite; transform-origin: center; } 
+      .g-left-valves { animation: dialRotate -360deg 5s linear infinite; transform-origin: 54px 61px;} 
+      .g-right-valves { animation: dialRotate 360deg 5s linear infinite; transform-origin: 133px 61px;} 
+      .puff-1 { animation: puffUp 1.5s ease-in-out infinite alternate; transform-origin: 55px 120px; }
+      .puff-2 { animation: puffUp 1.5s ease-in-out infinite alternate 0.5s; transform-origin: 80px 120px; }
+      .puff-3 { animation: puffUp 1.5s ease-in-out infinite alternate 1s; transform-origin: 104px 120px; }
+      .puff-4 { animation: puffUp 1.5s ease-in-out infinite alternate 1.5s; transform-origin: 129px 120px; } 
+      @keyframes plantFloat {
+        0% { transform: translateY(4px); }
+        50% { transform: translateY(-8px); }
+        100% { transform: translateY(4px); }
+      }
+      @keyframes dialRotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes puffUp {
+        0% { transform: translateY(0px) scale(1); opacity: 1;}
+        100% { transform: translateY(-5px) scale(0.9); opacity: 0.8;}
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <circle class="plpathOne" cx="92.45" cy="92.45" r="92.45"/>
+      <g>
+        <path class="plpathTwo" d="M67.67,141.25c.41-6.47,5.8-11.6,12.38-11.6s11.94,5.1,12.37,11.56M92.49,141.08c.5-6.39,5.84-11.42,12.36-11.42s11.98,5.14,12.38,11.62M117.29,141.16c.46-6.43,5.82-11.5,12.37-11.5s12.4,5.55,12.4,12.4H42.85c0-6.85,5.55-12.4,12.4-12.4s11.96,5.13,12.38,11.59" data-original="#fff"/>        
+        <path class="plpathTwo puff-1" d="M55.25,114.21c3.41,0,6.2,2.79,6.2,6.2v2.02c0,3.41-2.79,6.2-6.2,6.2s-6.2-2.79-6.2-6.2v-2.02c0-3.41,2.79-6.2,6.2-6.2Z" data-original="#fff"/>
+        <path class="plpathTwo puff-2" d="M80.05,114.21c3.41,0,6.2,2.79,6.2,6.2v2.02c0,3.41-2.79,6.2-6.2,6.2s-6.2-2.79-6.2-6.2v-2.02c0-3.41,2.79-6.2,6.2-6.2Z" data-original="#fff"/>
+        <path class="plpathTwo puff-3" d="M104.85,114.21c3.41,0,6.2,2.79,6.2,6.2v2.02c0,3.41-2.79,6.2-6.2,6.2s-6.2-2.79-6.2-6.2v-2.02c0-3.41,2.79-6.2,6.2-6.2Z" data-original="#fff"/>
+        <path class="plpathTwo puff-4" d="M129.66,114.21c3.41,0,6.2,2.79,6.2,6.2v2.02c0,3.41-2.79,6.2-6.2,6.2s-6.2-2.79-6.2-6.2v-2.02c0-3.41,2.79-6.2,6.2-6.2Z" data-original="#fff"/>        
+        <path class="plpathTwo" d="M104.85,114.21l1.97-34.22M78.08,79.99l1.97,34.21M92.45,42.85c3.33,0,6.05,2.73,6.05,6.07v1.97c0,3.34-2.72,6.07-6.05,6.07s-6.05-2.73-6.05-6.07v-1.97c0-3.34,2.72-6.07,6.05-6.07ZM80.35,70.07c0-6.68,5.42-12.1,12.1-12.1s12.1,5.42,12.1,12.1M101.53,79.14h9.53v-8.07h-37.2v8.07h9.53" data-original="#fff"/>        
+        <g class="g-left-valves">
+          <path class="plpathTwo" d="M51.54,60.99h5.83M56.4,79.14l5.05-2.91M56.4,42.85l5.05,2.91" data-original="#fff"/>
+        </g>        
+        <g class="g-right-valves">
+          <path class="plpathTwo" d="M135.86,60.99h-5.83M130.99,79.14l-5.05-2.91M130.99,42.85l-5.05,2.91" data-original="#fff"/>
+        </g>        
+        <path class="plpathTwo" d="M92.45,79.14h0" data-original="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

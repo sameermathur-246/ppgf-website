@@ -1,0 +1,337 @@
+{
+  "title": "ICPC Internship",
+  "route": "/introductory-course-to-political-consulting/",
+  "sections": [
+    {
+      "id": "section-02891bc",
+      "type": "programmeBanner",
+      "heading": "",
+      "paragraphs": [],
+      "image": "/assets/icpc-identity-reverse.svg",
+      "links": [
+        {
+          "label": "About",
+          "href": "#about"
+        },
+        {
+          "label": "Structure",
+          "href": "#structure"
+        },
+        {
+          "label": "Experience",
+          "href": "#experience"
+        },
+        {
+          "label": "Eligibility",
+          "href": "#eligibility"
+        },
+        {
+          "label": "Process",
+          "href": "#process"
+        },
+        {
+          "label": "FAQs",
+          "href": "#faqs"
+        },
+        {
+          "label": "Apply",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "split",
+      "heading": "Where India's next <em>policymakers</em> and political minds begin",
+      "paragraphs": [
+        "<p>Behind every policy, government decision, and political campaign are people who understand how the system really works. The Introductory Course to Political Consulting (ICPC) is designed for students and young professionals who want to understand how this world actually works.</p>",
+        "<p>The programme introduces participants to the fundamentals of policy, politics and governance through structured online training, mentorship, group exercises, and an in-office internship on policy and political mandates.</p>",
+        "<p>ICPC serves as an accessible entry point for individuals exploring careers in public policy, governance, political strategy, communication, research and political consulting.</p>"
+      ],
+      "image": "/assets/icpc-about.webp",
+      "buttons": [
+        {
+          "label": "Apply Now",
+          "href": "https://ppgf.in/apply"
+        },
+        {
+          "label": "Download Programme Details",
+          "href": null
+        }
+      ]
+    },
+    {
+      "id": "section-4aa1cc2",
+      "type": "iconCards",
+      "heading": "Shaping political <br><em>consultants</em> of tomorrow",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "Political<br> systems",
+          "description": "Understanding democratic structures, elections, and political institutions.",
+          "image": "/assets/PoliticalSystems.svg"
+        },
+        {
+          "title": "Campaign<br> strategy",
+          "description": "Introduction to campaign planning, voter outreach, and political operations.",
+          "image": "/assets/CampaignStrategy.svg"
+        },
+        {
+          "title": "Political<br> communication",
+          "description": "Learning how messaging, narratives, and public engagement shape campaigns.",
+          "image": "/assets/PoliticalCommunication.svg"
+        },
+        {
+          "title": "Public affairs<br> exposure",
+          "description": "Exploring the relationship between governance, politics, and public perception.",
+          "image": "/assets/Public-Affairs-Exposure.svg"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "type": "trainingStages",
+      "heading": "Programme <em>Structure</em>",
+      "paragraphs": [],
+      "tone": "blush",
+      "cards": [
+        {
+          "title": "Foundation Training",
+          "meta": "1 month · Online · Self-paced",
+          "description": "The essentials of policy, politics and governance through weekend interactions, readings and assignments.",
+          "icon": "/assets/learning-1.svg"
+        },
+        {
+          "title": "Advanced Training",
+          "meta": "2 months · Online · Self-paced",
+          "description": "Weekend lectures, mentorship cohorts and group competitions. ₹5,000 awarded on successful completion.",
+          "icon": "/assets/Leadership-Engagement-icon.svg"
+        },
+        {
+          "title": "In-Office Internship",
+          "meta": "1–3 months · Offline",
+          "description": "Work alongside live teams in policy and politics, with a monthly stipend of ₹10,000–₹40,000.",
+          "icon": "/assets/Institutional-Awareness-1.svg"
+        }
+      ]
+    },
+    {
+      "id": "section-8722b28",
+      "type": "learning",
+      "heading": "Core <em>learnings</em>",
+      "paragraphs": [
+        "<p>Twelve courses across Foundation and Advanced Training, built to show you how India is governed and how politics works on the ground.</p>"
+      ],
+      "image": "/assets/aif-programme-structure.webp",
+      "cards": [
+        {
+          "title": "Democracy and the Constitution",
+          "description": "Decoding how power is structured, and how Parliament actually moves.",
+          "icon": "/assets/icon-b2a7105222.svg"
+        },
+        {
+          "title": "Caste, society and history",
+          "description": "Reading the social arithmetic that decides elections.",
+          "icon": "/assets/icon-0ed0895e76.svg"
+        },
+        {
+          "title": "Campaigns and communication",
+          "description": "Engineering narratives that cut through and mobilise voters.",
+          "icon": "/assets/icon-d4c6ccaba7.svg"
+        },
+        {
+          "title": "Political intelligence and research",
+          "description": "Ground intel, verified, documented and turned into decisions.",
+          "icon": "/assets/icon-4512541dee.svg"
+        },
+        {
+          "title": "Economics, data and AI",
+          "description": "Budgets, datasets and AI tooling, read like a strategist.",
+          "icon": "/assets/icon-8d0fcebdc6.svg"
+        }
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "experience",
+      "type": "quotes",
+      "layout": "grid",
+      "heading": "Where <em>ICPC</em> took them",
+      "paragraphs": [
+        "<p>They came in curious. Here's what they left with, and where they are now.</p>"
+      ],
+      "quotes": [
+        {
+          "name": "Hitanshi Kalra",
+          "image": "/assets/icpc-alumni-hitanshi-kalra.webp",
+          "role": "Graduated, Kamla Nehru College, University of Delhi",
+          "quote": "As an ICPC alumna and a Political Science graduate from Kamala Nehru College, University of Delhi, I always wanted to understand how ideas translate into action beyond the classroom. ICPC gave me that platform. It helped me understand governance from a practical lens, build purposeful narratives, navigate complex situations, and identify the right course of action, while strengthening my research, analytical, communication, and strategic thinking skills."
+        },
+        {
+          "name": "Neeyati Tomar",
+          "image": "/assets/icpc-alumni-neeyati-tomar.webp",
+          "role": "Fifth-year B.A. LL.B. student at Symbiosis Law School, Noida.",
+          "quote": "I joined the ICPC Internship Programme at PPGF because I wanted to understand how law, public policy and governance intersect in practice. As a law student, I wanted practical exposure to the policy-making process: how legislative and judicial developments actually shape public policy. I worked on legislative research, judicial monitoring and policy writing, which strengthened my research, analytical and drafting skills and gave me a real sense of how policy works outside a textbook."
+        },
+        {
+          "name": "Sabya Sachi Parth",
+          "image": "/assets/icpc-alumni-sabya-sachi-parth.webp",
+          "role": "Third Year Economics Student at the University of Delhi",
+          "quote": "During my internship, I had the opportunity to work on policy research, economic and governance issues, data analysis and policy-oriented writing. Working on diverse projects helped me strengthen my research, analytical and writing skills while giving me practical exposure to how policy research is conducted and translated into meaningful insights."
+        },
+        {
+          "name": "Tarun Panwar",
+          "image": "/assets/icpc-alumni-tarun-panwar.webp",
+          "role": "Third year, Shaheed Sukhdev College of Business",
+          "quote": "My internship at PPGF was a valuable learning experience that enabled me to learn from industry experts and gain practical insights into public policy and governance. The internship strengthened my critical thinking, problem-solving, and communication skills, while deepening my understanding of how public policy, politics, and governance intersect. It also enhanced my ability to interpret complex issues, assess evidence, and translate research findings into actionable insights-skills that I look forward to applying in future professional roles."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "type": "eligibility",
+      "heading": "Who can <em>apply?</em>",
+      "paragraphs": [
+        "<p>If nation-building sounds like work you'd like to do, this is for you.</p>"
+      ],
+      "image": "/assets/aif-who-apply.webp",
+      "subheading": "Suitable participants",
+      "details": [
+        "<ul><li>School, undergraduate and postgraduate students</li><li>Freshers and recent graduates</li><li>From any stream- law, political science, economics, journalism, engineering, management, or anything else</li><li>Curiosity about how the country is run. No experience needed.</li></ul>"
+      ]
+    },
+    {
+      "id": "process",
+      "type": "steps",
+      "heading": "Application <em>process</em>",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "Tell us about you",
+          "description": "Apply at ppgf.in/apply with your details and resume. We're looking for curiosity, not credentials.",
+          "icon": "/assets/icon-10827fd8e8.svg"
+        },
+        {
+          "title": "Show us how you think",
+          "description": "A short written assignment. There's no right answer, only clear thinking.",
+          "icon": "/assets/icon-c50c1efa57.svg"
+        },
+        {
+          "title": "Solve a real problem",
+          "description": "A take-home presentation on a policy or governance challenge.",
+          "icon": "/assets/icon-3e7cc6c58e.svg"
+        }
+      ]
+    },
+    {
+      "id": "section-e33a582",
+      "type": "stats",
+      "heading": "What You <em>Take Away</em>",
+      "paragraphs": [
+        "<p>A ₹5,000 stipend when you finish training, ₹10,000–₹40,000 a month during in-office work, and a PPGF certificate. Honestly, the certificate is the smallest thing you'll leave with.</p>"
+      ],
+      "tone": "blush",
+      "items": [
+        {
+          "value": "5000",
+          "prefix": "₹",
+          "label": "Award on successful completion of Advanced Training"
+        },
+        {
+          "value": "10000",
+          "prefix": "₹",
+          "suffix": "–₹40,000",
+          "label": "Monthly stipend during the in-office internship"
+        }
+      ]
+    },
+    {
+      "id": "section-1569e32",
+      "type": "learning",
+      "heading": "<em>Outcomes</em>",
+      "paragraphs": [],
+      "image": "/assets/icpc-participants-gain.jpg",
+      "cards": [
+        {
+          "title": "Skillset",
+          "description": "Policy research, political literacy, documentation, data fluency and strategic thinking.",
+          "icon": "/assets/icon-4512541dee.svg"
+        },
+        {
+          "title": "Mentorship",
+          "description": "People who've done this work, guiding you through it.",
+          "icon": "/assets/Leadership-Engagement-icon.svg"
+        },
+        {
+          "title": "Network",
+          "description": "1350+ alumni in policy, governance, politics and beyond.",
+          "icon": "/assets/Network-cion-1.svg"
+        },
+        {
+          "title": "Clarity",
+          "description": "A real answer to \"Is this the career I want?\"",
+          "icon": "/assets/Analytical-Thinking.svg"
+        },
+        {
+          "title": "Pathway",
+          "description": "Full-time opportunities in fields that rarely open their doors.",
+          "icon": "/assets/icon-36685a5d5d.svg"
+        }
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "faqs",
+      "type": "faqs",
+      "heading": "Frequently<br> asked <em>questions</em>",
+      "paragraphs": [],
+      "image": "/assets/aif-faqs.webp",
+      "items": [
+        {
+          "question": "Who is this for?",
+          "answer": "<p>School students, college students, freshers and recent graduates, from any stream or discipline.</p>"
+        },
+        {
+          "question": "Do I need any prior experience?",
+          "answer": "<p>No. You don't need a background in policy or politics, or any experience. We're only looking for curiosity. Everything else is what we teach.</p>"
+        },
+        {
+          "question": "How does the selection work?",
+          "answer": "<p>Apply at <a href=\"https://ppgf.in/apply\">ppgf.in/apply</a> with your details and resume. Selection runs in three rounds: resume screening, a written assignment, and a presentation task.</p>"
+        },
+        {
+          "question": "Is there a fee?",
+          "answer": "<p>No. The programme is free at every stage. You also receive ₹5,000 upon completing Advanced Training and a monthly stipend of ₹10,000–₹40,000 during the in-office internship.</p>"
+        },
+        {
+          "question": "Can I do this alongside my studies?",
+          "answer": "<p>Yes, and it's built that way. Lectures are either recorded or held on weekends, and coursework is self-paced, so the programme runs alongside your academic calendar.</p>"
+        },
+        {
+          "question": "Do I have to complete the whole programme?",
+          "answer": "<p>No. You'll receive a certificate at the end of each stage, and you're free to stop whenever you choose. Finish Foundation, and you can stop there with a certificate in hand, or carry on to Advanced.</p>"
+        },
+        {
+          "question": "How does the in-office internship work?",
+          "answer": "<p>Complete your training, and you have nine months to take it up, whenever it suits you. It runs anywhere from one to three months, and you can share your preferences for the team you'd like to join, the location, and the months that work for you.</p>"
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "type": "cta",
+      "heading": "The country is being <em>shaped</em> right now. Be in the room.",
+      "paragraphs": [
+        "<p>Check the application form for current intake details.</p>"
+      ],
+      "image": "/assets/mf-applyBg-scaled.webp",
+      "buttons": [
+        {
+          "label": "Apply Now",
+          "href": "https://ppgf.in/apply"
+        }
+      ]
+    }
+  ],
+  "theme": "icpc"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "ICPC Internship Application",
+  "route": "/icpc-internship-application/",
+  "sections": [
+    {
+      "id": "application",
+      "type": "heading",
+      "heading": "ICPC Internship Application",
+      "paragraphs": [
+        "<p>Use the programme application form to check the current intake and apply.</p>"
+      ],
+      "titleLevel": 1,
+      "buttons": [
+        {
+          "label": "Open application form",
+          "href": "https://ppgf.in/apply"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "title": "Mookerjee Fellowship",
+  "route": "/mookerjee-fellowship/",
+  "sections": [
+    {
+      "id": "section-02891bc",
+      "type": "programmeBanner",
+      "heading": "",
+      "paragraphs": [],
+      "image": "/assets/mookerjee-fellowship-identity-reverse.svg",
+      "links": [
+        {
+          "label": "About",
+          "href": "#about"
+        },
+        {
+          "label": "Structure",
+          "href": "#section-02262df"
+        },
+        {
+          "label": "Responsibilities",
+          "href": "#structure"
+        },
+        {
+          "label": "Eligibility",
+          "href": "#eligibility"
+        },
+        {
+          "label": "Process",
+          "href": "#process"
+        },
+        {
+          "label": "Alumni",
+          "href": "/about-us/#alumni"
+        },
+        {
+          "label": "FAQs",
+          "href": "#faqs"
+        },
+        {
+          "label": "Apply",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "split",
+      "heading": "Mookerjee <em>Fellowship</em>",
+      "paragraphs": [
+        "<p>The Mookerjee Fellowship is PPGF's flagship 12-month, full-time programme for young graduates and professionals seeking to build careers at the convergence of policy, politics and governance.</p>",
+        "<p>Through intensive training, ground-level policy research and a nine-month deputation with the offices of senior elected representatives and public leaders, the Fellowship prepares young professionals to provide actionable support to the institutions and individuals shaping India's public life.</p>"
+      ],
+      "image": "/assets/mf-about.webp",
+      "buttons": [
+        {
+          "label": "Explore the Fellowship",
+          "href": "#highlights"
+        },
+        {
+          "label": "Apply Now",
+          "href": "https://application.ppgf.in/"
+        }
+      ],
+      "subheading": "Building India's Public Leadership Pipeline"
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "heading": "The Fellowship <em>at a Glance</em>",
+      "items": [
+        {
+          "value": "12",
+          "suffix": " months",
+          "label": "Full-time programme"
+        },
+        {
+          "value": "3",
+          "suffix": " months",
+          "label": "Structured training"
+        },
+        {
+          "value": "9",
+          "suffix": " months",
+          "label": "Leadership deputation"
+        },
+        {
+          "value": "50000",
+          "prefix": "₹",
+          "label": "Monthly stipend"
+        },
+        {
+          "value": "4",
+          "label": "Cohorts since 2023"
+        }
+      ]
+    },
+    {
+      "id": "section-02262df",
+      "type": "programmeTimeline",
+      "heading": "Programme <em>Structure</em>",
+      "paragraphs": [
+        "<p>The Mookerjee Fellowship is a 12-month programme comprising a three-month training phase followed by a nine-month leadership deputation. The training phase combines expert-led classroom sessions with practical, field-based learning. The Ground Intelligence Exercise (also referred to as the Policy Practicum) is conducted during the final month of the three-month training phase.</p>"
+      ],
+      "phases": [
+        {
+          "period": "Months 1–3",
+          "title": "Training",
+          "image": "/assets/theoretical-module.webp",
+          "imageAlt": "Participants during a fellowship training session",
+          "description": "The Fellowship begins with an intensive, expert-led training programme designed to prepare Fellows for the responsibilities of working in political and governance institutions. Training sessions cover political documentation, the Indian Constitution, parliamentary procedure, democracy, social structures, political campaigns, communications and allied domains.",
+          "practicum": {
+            "period": "Month 3",
+            "title": "Policy Practicum",
+            "subtitle": "Ground Intelligence Exercise",
+            "description": "The Ground Intelligence Exercise is an integral part of the Mookerjee Fellowship's three-month training phase and is conducted during its final month. Working in teams, Fellows investigate allocated public-policy problem statements through field visits, stakeholder interactions, primary research and secondary analysis. The exercise enables Fellows to understand public issues on the ground, examine implementation challenges and develop evidence-based findings and recommendations.",
+            "cohort": "2026–27 cohort",
+            "stats": [
+              {
+                "value": "15",
+                "label": "States covered"
+              },
+              {
+                "value": "11",
+                "label": "Teams"
+              },
+              {
+                "value": "22",
+                "label": "Problem statements"
+              }
+            ]
+          }
+        },
+        {
+          "period": "Months 4–12",
+          "title": "Leadership Deputation",
+          "image": "/assets/experiential-module.webp",
+          "imageAlt": "Participants in an experiential fellowship session",
+          "description": "Following the three-month training phase, Fellows undertake a nine-month deputation with the offices of senior elected representatives and public leaders. Working as part of these offices, Fellows contribute to live political, legislative, policy, communication and constituency-related assignments."
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "type": "iconCards",
+      "heading": "<em>Responsibilities</em> of Fellows",
+      "paragraphs": [
+        "<p>Assignments vary according to the needs of the host office.</p>"
+      ],
+      "cards": [
+        {
+          "title": "Parliamentary Research",
+          "description": "Research, documentation, legislative briefs and background notes.",
+          "icon": "/assets/Legislative-Research-1.svg"
+        },
+        {
+          "title": "Constituency Research",
+          "description": "Grievance data analysis and redressal, constituency-level research and stakeholder coordination.",
+          "icon": "/assets/Governance-Administrative-Processes.svg"
+        },
+        {
+          "title": "Policy Documentation",
+          "description": "Policy research, documentation, data compilation and analysis.",
+          "icon": "/assets/Research-Briefing-Support.svg"
+        },
+        {
+          "title": "Project Monitoring",
+          "description": "Project tracking, implementation monitoring and coordination with relevant stakeholders.",
+          "icon": "/assets/Analytical-Thinking.svg"
+        },
+        {
+          "title": "Digital and Public Engagement",
+          "description": "Media coordination, public engagement, communication support and outreach.",
+          "icon": "/assets/Media-Public-Affairs.svg"
+        },
+        {
+          "title": "Campaign Research and Coordination",
+          "description": "Campaign research, organisational coordination and on-ground execution.",
+          "icon": "/assets/Political-Strategy-Communication.svg"
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "type": "iconCards",
+      "heading": "Why Choose the <em>Mookerjee Fellowship</em>?",
+      "cards": [
+        {
+          "title": "Structured Learning",
+          "description": "Expert-led training in political, policy, legislative and governance-related subjects.",
+          "icon": "/assets/learning-1.svg"
+        },
+        {
+          "title": "Ground-Level Research",
+          "description": "An opportunity to investigate live public-policy issues through fieldwork, stakeholder engagement and research.",
+          "icon": "/assets/Research-Briefing-Support.svg"
+        },
+        {
+          "title": "Institutional Exposure",
+          "description": "Direct experience of working with senior elected representatives and their offices.",
+          "icon": "/assets/Institutional-Awareness-1.svg"
+        },
+        {
+          "title": "Practical Responsibilities",
+          "description": "Opportunities to contribute to research, legislative work, policy documentation, communications, constituency engagement and other live assignments.",
+          "icon": "/assets/Legislative-Research-1.svg"
+        },
+        {
+          "title": "Professional Development",
+          "description": "The opportunity to develop the judgement, discipline and capabilities required for a career in the political, policy and governance ecosystem.",
+          "icon": "/assets/Leadership-Engagement-icon.svg"
+        }
+      ],
+      "paragraphs": [
+        "<p>The Mookerjee Fellowship offers young graduates and professionals an opportunity to develop the knowledge, skills and professional judgement required to work at the convergence of policy, politics and governance.</p>",
+        "<p>Through intensive training, a Ground Intelligence Exercise and a nine-month deputation with the offices of senior elected representatives and public leaders, Fellows gain practical experience of the institutions and processes that shape public life.</p>"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "type": "eligibility",
+      "heading": "Who Can <em>Apply</em>?",
+      "paragraphs": [
+        "<p>The Mookerjee Fellowship is intended for young Indian graduates and early-career professionals who are interested in working at the convergence of policy, politics and governance.</p>"
+      ],
+      "image": "/assets/home_blog4-copy.webp",
+      "subheading": "Eligibility criteria",
+      "details": [
+        "<ul><li><strong>Nationality</strong> · Applicants must be Indian citizens.</li><li><strong>Age</strong> · Applicants must meet the prescribed age limit of 25 years. The date-of-birth cutoff will be confirmed for the 2027–28 cohort.</li><li><strong>Education</strong> · Recent graduates and eligible final-year students may apply. The graduation-completion requirement for 2027–28 is pending confirmation.</li><li><strong>Full-time commitment</strong> · Fellows cannot pursue another academic or professional engagement during the programme.</li></ul>",
+        "<p><strong>Still pursuing your degree when the fellowship starts?</strong> Consider the <a href=\"/introductory-course-to-political-consulting/\">ICPC Internship</a>.</p>"
+      ]
+    },
+    {
+      "id": "process",
+      "type": "tabs",
+      "heading": "Application <em>process</em>",
+      "paragraphs": [],
+      "tabs": [
+        {
+          "label": "Selection process",
+          "blocks": [
+            {
+              "kind": "text",
+              "html": "<div><p>The Mookerjee Fellowship seeks individuals who demonstrate intellectual curiosity, leadership potential, and a genuine interest in India’s policy, political, and governance ecosystem. Our selection<br>process is designed to identify candidates who are eager to learn, engage, and contribute meaningfully to public life.</p></div>",
+              "text": "The Mookerjee Fellowship seeks individuals who demonstrate intellectual curiosity, leadership potential, and a genuine interest in India’s policy, political, and governance ecosystem. Our selectionprocess is designed to identify candidates who are eager to learn, engage, and contribute meaningfully to public life."
+            },
+            {
+              "kind": "stages",
+              "items": [
+                {
+                  "title": "Online application",
+                  "paragraphs": [
+                    "<div>Submit your application along with the required documents, academic details, and a statement outlining your interest in the fellowship.</div>"
+                  ]
+                },
+                {
+                  "title": "Aptitude & assessment test",
+                  "paragraphs": [
+                    "<div>Shortlisted applicants undertake an assessment designed to evaluate analytical thinking,\ncomprehension, awareness of public affairs, and problem-solving abilities.</div>"
+                  ]
+                },
+                {
+                  "title": "Personal interaction",
+                  "paragraphs": [
+                    "<div>Selected candidates are invited for an interview to assess motivation, communication skills, intellectual\ncuriosity, and alignment with the fellowship’s objectives.</div>"
+                  ]
+                },
+                {
+                  "title": "Final selection",
+                  "paragraphs": [
+                    "<div>Successful applicants receive an offer to join the Mookerjee Fellowship and begin their journey into\nIndia’s policy, politics, and governance ecosystem.</div>"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Application timeline & documents",
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Everything you need to know",
+              "html": "Everything you need to know"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>The application process is designed to be simple and transparent. Applicants are encouraged to prepare the required documents<br>in advance and submit their applications within the specified timelines.</p></div>",
+              "text": "The application process is designed to be simple and transparent. Applicants are encouraged to prepare the required documentsin advance and submit their applications within the specified timelines."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/application-window-new.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Application window",
+              "html": "Application window"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Applications are accepted during designated admission cycles announced by PPGF.</p></div>",
+              "text": "Applications are accepted during designated admission cycles announced by PPGF."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/assessment-phase-1.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Assessment phase",
+              "html": "Assessment phase"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Eligible applicants will receive details regarding the aptitude assessment and evaluation process.</p></div>",
+              "text": "Eligible applicants will receive details regarding the aptitude assessment and evaluation process."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/interview-round-1.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Interview round",
+              "html": "Interview round"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Shortlisted candidates will be invited for a personal interaction with the selection panel.</p></div>",
+              "text": "Shortlisted candidates will be invited for a personal interaction with the selection panel."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/fellowship-commencement-1-1.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Fellowship commencement",
+              "html": "Fellowship commencement"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Selected fellows will receive program schedules before fellowship commencement.</div>",
+              "text": "Selected fellows will receive program schedules before fellowship commencement."
+            },
+            {
+              "kind": "heading",
+              "text": "Documents required",
+              "html": "Documents required"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Updated Resume / Curriculum Vitae</p></div>",
+              "text": "Updated Resume / Curriculum Vitae"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Academic Transcripts or Marksheets</p></div>",
+              "text": "Academic Transcripts or Marksheets"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Government-issued Identity Proof\n</div>",
+              "text": "Government-issued Identity Proof"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Statement of Purpose (SOP)</p></div>",
+              "text": "Statement of Purpose (SOP)"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Recent Passport-size Photograph</div>",
+              "text": "Recent Passport-size Photograph"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Any Additional Documents (Optional)</div>",
+              "text": "Any Additional Documents (Optional)"
+            }
+          ]
+        },
+        {
+          "label": "Test preparation",
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Preparing for the fellowship assessment",
+              "html": "Preparing for the fellowship assessment"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>The fellowship assessment is designed to evaluate aptitude, analytical thinking, awareness of public affairs, and the ability to engage with complex ideas.<br>Candidates are not expected to possess specialist knowledge but should demonstrate curiosity, reasoning ability, and a willingness to learn.</p></div>",
+              "text": "The fellowship assessment is designed to evaluate aptitude, analytical thinking, awareness of public affairs, and the ability to engage with complex ideas.Candidates are not expected to possess specialist knowledge but should demonstrate curiosity, reasoning ability, and a willingness to learn."
+            },
+            {
+              "kind": "heading",
+              "text": "Focus areas",
+              "html": "Focus areas"
+            },
+            {
+              "kind": "image",
+              "src": "/assets/current-affairs-public-issues-1.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Current Affairs & Public Issues",
+              "html": "Current Affairs & Public Issues"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Stay informed about key developments in politics, governance, public policy, and national affairs.</div>",
+              "text": "Stay informed about key developments in politics, governance, public policy, and national affairs."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/Analytical-Thinking.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Analytical Thinking",
+              "html": "Analytical Thinking"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Develop the ability to interpret information, identify patterns, and evaluate arguments objectively.</div>",
+              "text": "Develop the ability to interpret information, identify patterns, and evaluate arguments objectively."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/Reading-Comprehension.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Reading Comprehension",
+              "html": "Reading Comprehension"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Strengthen your ability to understand, analyse, and interpret written material.</div>",
+              "text": "Strengthen your ability to understand, analyse, and interpret written material."
+            },
+            {
+              "kind": "image",
+              "src": "/assets/communication-expression-1.svg",
+              "alt": ""
+            },
+            {
+              "kind": "heading",
+              "text": "Communication & Expression",
+              "html": "Communication & Expression"
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Practice articulating your thoughts clearly and logically on contemporary issues.</p></div>",
+              "text": "Practice articulating your thoughts clearly and logically on contemporary issues."
+            },
+            {
+              "kind": "heading",
+              "text": "Recommended approach",
+              "html": "Recommended approach"
+            },
+            {
+              "kind": "text",
+              "html": "<div>Follow credible news and policy sources regularly.</div>",
+              "text": "Follow credible news and policy sources regularly."
+            },
+            {
+              "kind": "text",
+              "html": "<div>Read about India’s political and governance institutions.</div>",
+              "text": "Read about India’s political and governance institutions."
+            },
+            {
+              "kind": "text",
+              "html": "<div>Practice critical thinking and structured writing.</div>",
+              "text": "Practice critical thinking and structured writing."
+            },
+            {
+              "kind": "text",
+              "html": "<div><p>Stay curious and engage with diverse perspectives.</p></div>",
+              "text": "Stay curious and engage with diverse perspectives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-165c0f6",
+      "type": "gallery",
+      "heading": "Fellowship as a <br><em>foundation</em>",
+      "paragraphs": [
+        "<div>The fellowship serves as a gateway into sustained engagement with governance,<br> institutional systems, policy research, and public leadership pathways.</div>"
+      ],
+      "images": [
+        "/assets/foundationGall6.webp",
+        "/assets/foundationGall5.webp",
+        "/assets/foundationGall4.webp",
+        "/assets/foundationGall3.webp",
+        "/assets/foundationGall2.webp",
+        "/assets/foundationGall1.webp"
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "section-8e2361d",
+      "type": "quotes",
+      "heading": "From those<br> who <em>lead</em>",
+      "paragraphs": [
+        "<div><p>The perspectives from leaders working at the intersection of policy, politics, and governance matter. Their experiences with Mookerjee Fellows<br>offer valuable insights into the program’s impact, potential, and contribution to developing India’s next generation of public leaders.</p></div>"
+      ],
+      "quotes": [
+        {
+          "quote": "The Mookerjee Fellow in our office made invaluable contributions across various domains displaying exceptional professionalism and dedication. His political work was outstanding including work on issue briefs and talking pointers. His policy work was exceptional too with his contribution to the CM Dashboard Project invaluable.",
+          "name": "Dr. Pramod Sawant",
+          "role": "Chief Minister, Goa",
+          "image": "/assets/Pramod-Sawant.webp"
+        },
+        {
+          "quote": "The Mookerjee Fellow in our office made invaluable contributions across various domains displaying exceptional professionalism and dedication. His political work was outstanding including work on issue briefs and talking pointers. His policy work was exceptional too with his contribution to the CM Dashboard Project invaluable.",
+          "name": "Smt Vanathi Srinivasan",
+          "role": "MLA, Tamil Nadu",
+          "image": "/assets/Vanathi-Srinivasan.webp"
+        },
+        {
+          "quote": "The Mookerjee Fellows in our office displayed remarkable professionalism, work ethic and political attitude. They embraced the work promptly and established a close connection with on ground volunteers. Their knowledge of the Marathi electorate was invaluable to our team, greatly contributing to the election campaign!",
+          "name": "Shri Piyush Goyal",
+          "role": "Minister of Commerce & Industry, India",
+          "image": "/assets/image.png"
+        },
+        {
+          "quote": "The Mookerjee Fellow has shown exceptional reliability and zeal throughout her fellowship. During the General Elections of 2024, she skillfully managed the entire Assembly Constituency of Mahanga, demonstrating her capability and dedication. The Fellow's overall performance has been commendable.",
+          "name": "Shri Baijayant 'Jay' Panda",
+          "role": "Member of Parliament, Kendrapara",
+          "image": "/assets/image-1.png"
+        }
+      ],
+      "tone": "blush"
+    },
+    {
+      "id": "faqs",
+      "type": "faqs",
+      "heading": "Frequently<br> asked <em>questions</em>",
+      "paragraphs": [],
+      "image": "/assets/aif-faqs.webp",
+      "items": [
+        {
+          "question": "Who can apply for the Mookerjee Fellowship?",
+          "answer": "<p>The Fellowship is open to Indian citizens who are recent graduates or eligible final-year university students and meet the prescribed age criteria. Applicants must be interested in building a career in policy, politics and governance. See <a href=\"#eligibility\">Who Can Apply?</a> for the criteria.</p>"
+        },
+        {
+          "question": "Is there an age limit to apply for the Fellowship?",
+          "answer": "<p>Yes. Applicants must be within the prescribed age limit of 25 years. The applicable date-of-birth cut-off will be specified for the 2027–28 cohort in the application announcement.</p>"
+        },
+        {
+          "question": "Will Fellows receive a stipend?",
+          "answer": "<p>Yes. Fellows will receive a stipend of ₹50,000 per month during the Fellowship, including the training phase.</p>"
+        },
+        {
+          "question": "Can Fellows pursue any other professional or academic engagement?",
+          "answer": "<p>No. The Mookerjee Fellowship is a full-time programme and requires complete commitment throughout its duration. Fellows cannot undertake simultaneous academic or professional engagements.</p>"
+        },
+        {
+          "question": "Can professionals pursue both the ICPC Internship and the Mookerjee Fellowship?",
+          "answer": "<p>Choose the programme that matches your current stage. The <a href=\"/introductory-course-to-political-consulting/#eligibility\">ICPC Internship</a> is open to students, freshers and recent graduates. The Mookerjee Fellowship is a full-time programme for eligible graduates and early-career professionals.</p>"
+        },
+        {
+          "question": "Will Fellows receive a certificate upon completion of the Fellowship?",
+          "answer": "<p>Yes. Fellows who successfully complete the programme will receive a course completion certificate from the Policy, Politics and Governance Foundation (PPGF).</p>"
+        },
+        {
+          "question": "Will Fellows receive any post-Fellowship support?",
+          "answer": "<p>PPGF may provide career guidance and placement support based on a Fellow’s performance, potential and available opportunities. Employment and placement depend on available opportunities.</p>"
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "type": "cta",
+      "heading": "Be Part of India's <em>Public Leadership</em> Pipeline",
+      "paragraphs": [
+        "<p>The Mookerjee Fellowship offers talented young graduates and professionals a structured pathway to contribute to India's political, policy and governance ecosystem. Through training, field research and direct engagement with senior public leaders, Fellows develop the capabilities required to take on meaningful responsibilities in public life.</p>"
+      ],
+      "image": "/assets/mf-applyBg-scaled.webp",
+      "buttons": [
+        {
+          "label": "Apply for the Fellowship",
+          "href": "https://application.ppgf.in/"
+        },
+        {
+          "label": "Explore FAQs",
+          "href": "/mookerjee-fellowship/#faqs"
+        }
+      ]
+    }
+  ],
+  "theme": "fellowship"
+}

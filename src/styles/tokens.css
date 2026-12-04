@@ -1,0 +1,24 @@
+/* Edit this file to change the shared visual system. */
+@font-face{font-family:Inter;src:url('../../assets/inter-live-variable.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{
+ --font-body:Inter,Arial,sans-serif;
+ --font-heading:Inter,Arial,sans-serif;
+ --ink:#0a0a0a; --muted:#565656; --brand:#5b2031; --brand-dark:#401021;
+ --accent:#b0022e; --brand-red:#a02132; --blush:#fff2f7; --surface:#f0f0f0; --line:#ddd4d7;
+ --wrap:1290px; --gutter:32px; --radius:20px; --header-height:90px;
+ --space-section:80px; --space-grid:26px;
+}
+body[data-theme="aif"]{--brand:#c0811a;--brand-dark:#95601c;--blush:#f9f4ea;--programme-apply:#b68234;--accent:#95601c}
+body[data-theme="fellowship"]{--brand:#bc4829;--brand-dark:#8a3122;--blush:#fff5f3;--accent:#ad5031}
+
+body[data-page="icpc"]{--brand:#641a32}
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/roboto.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}

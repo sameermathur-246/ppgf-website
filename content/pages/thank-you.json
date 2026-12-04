@@ -1,0 +1,21 @@
+{
+  "title": "Application enquiries",
+  "route": "/thank-you/",
+  "sections": [
+    {
+      "id": "section-ccd01ae",
+      "heading": "Application <em>enquiries</em>",
+      "paragraphs": [
+        "<p>For help with an application, email <a href=\"mailto:updates@ppgf.in\">updates@ppgf.in</a>.</p>"
+      ],
+      "type": "heading",
+      "titleLevel": 1,
+      "buttons": [
+        {
+          "label": "Return home",
+          "href": "/"
+        }
+      ]
+    }
+  ]
+}

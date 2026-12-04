@@ -1,0 +1,184 @@
+{
+  "title": "About Us",
+  "route": "/about-us/",
+  "sections": [
+    {
+      "id": "section-02891bc",
+      "type": "banner",
+      "heading": "Building India's <em>Public Leadership</em> Pipeline",
+      "paragraphs": [
+        "<p>The Policy, Politics and Governance Foundation (PPGF) creates structured pathways for talented young Indians seeking to work at the convergence of policy, politics and governance.</p>"
+      ],
+      "image": "/assets/aboutBanner-scaled.webp"
+    },
+    {
+      "id": "section-ccd01ae",
+      "type": "heading",
+      "heading": "Why We <em>Exist</em>?",
+      "paragraphs": [
+        "<p>India does not suffer from a shortage of political will or civilisational ambition. It suffers from a chronic shortage of professionally trained political and policy talent, nurtured through institutions and ideas necessary to serve our ambitions as a nation.</p>",
+        "<p>For most of its history, India has not built the necessary ecosystem of capable political professionals, legislative staff and public thinkers that feed trained people and the right ideas into governance year after year.</p>",
+        "<p>The deficit is not only of operators, but of serious, India-first idea makers, the long-form thinking published for posterity as literary, academic, narrative and sociological works that give a modernising state its direction.</p>",
+        "<p>PPGF seeks to address this institutional gap by creating structured pathways for talented young Indians to develop the knowledge, skills and professional capabilities required to contribute meaningfully to politics, policy and governance.</p>"
+      ],
+      "background": "/assets/grapics.webp"
+    },
+    {
+      "id": "section-609e6d1",
+      "type": "stats",
+      "heading": "",
+      "paragraphs": [],
+      "items": [
+        {
+          "value": "500",
+          "suffix": "+",
+          "label": "Fellows",
+          "icon": "/assets/fellows-1.svg",
+          "description": ""
+        },
+        {
+          "value": "3",
+          "suffix": "",
+          "label": "Programmes",
+          "icon": "/assets/learning-1.svg",
+          "description": ""
+        },
+        {
+          "value": "100",
+          "suffix": "+",
+          "label": "Network",
+          "icon": "/assets/Network-cion-1.svg",
+          "description": ""
+        },
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Engagement",
+          "icon": "/assets/engagement-1.svg",
+          "description": ""
+        },
+        {
+          "value": "1000",
+          "suffix": "+",
+          "label": "Opportunities",
+          "icon": "/assets/opportunities-1.svg",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "section-4aa1cc2",
+      "type": "philosophy",
+      "heading": "What We <em>Believe</em>",
+      "paragraphs": [
+        "<div><p>India’s governance ecosystem sits at the intersection of policy, politics, and governance—where policy sets the nation’s direction, politics reflects the public mandate, and governance turns ideas into meaningful action.</p></div>"
+      ],
+      "cards": [
+        {
+          "title": "Our Institutional Vision",
+          "description": "To build India's public leadership pipeline by developing a capable, informed and professionally trained pool of individuals equipped to contribute to the country's political, policy and governance ecosystem.",
+          "image": "/assets/vision-animation.svg"
+        },
+        {
+          "title": "Our Approach",
+          "description": "Through structured learning pathways, expert-led training, research, practical exposure and institutional engagement, PPGF seeks to cultivate talent and equip individuals to contribute meaningfully to nation-building.",
+          "image": "/assets/mission-animation.svg"
+        }
+      ],
+      "beliefs": [
+        {
+          "title": "Execution is essential",
+          "description": "Execution is an essential constraint if the right frameworks are to succeed. India not only lacks the right set of industrialising frameworks, it also lacks the trained people who turn intent into governed outcomes.",
+          "icon": "/assets/Analytical-Thinking.svg"
+        },
+        {
+          "title": "Policy-making via politics is a profession",
+          "description": "Policy-making and political work are real craft, strategy, legislative research, communication and campaign management. These are skills that can be taught and practised, not something one is merely born into.",
+          "icon": "/assets/Legislative-Research-1.svg"
+        },
+        {
+          "title": "Merit needs an on-ramp",
+          "description": "Capable young people who want to serve should have an opportunity to contribute and learn. PPGF seeks to build the missing ladder into political and policy life.",
+          "icon": "/assets/opportunities-1.svg"
+        },
+        {
+          "title": "The next generation must be cultivated deliberately",
+          "description": "A nation's modernising project does not assemble itself. Finding, training and backing talent on purpose is the key to nation-building.",
+          "icon": "/assets/Leadership-Engagement-icon.svg"
+        },
+        {
+          "title": "Ideas turned into works are infrastructure",
+          "description": "A modernising nation needs a steady supply of serious, original, India-first thinkers who can contribute to the intellectual and institutional foundations of public life.",
+          "icon": "/assets/learning-1.svg"
+        }
+      ]
+    },
+    {
+      "id": "section-165c0f6",
+      "type": "programmeCards",
+      "heading": "Creating <em>Pathways</em> for Nation-Building",
+      "paragraphs": [
+        "<p>PPGF brings together talented young Indians, elected representatives, political professionals, policymakers, researchers and other practitioners working across the political and governance ecosystem.</p>",
+        "<p>Through its three complementary verticals, PPGF creates opportunities for learning, research, professional development and institutional engagement. The objective is to build a pipeline of informed, capable and committed professionals who can contribute meaningfully to India's nation-building process.</p>"
+      ],
+      "cards": [
+        {
+          "title": "Introductory course<br> to political consulting",
+          "description": "A structured preparation and internship pathway for students entering policy, politics and governance.",
+          "image": "/assets/icpc-identity-reverse.svg",
+          "link": {
+            "label": "Explore",
+            "href": "/introductory-course-to-political-consulting/"
+          },
+          "background": "/assets/img_icpc.jpg",
+          "color": "#b68234"
+        },
+        {
+          "title": "Accelerating<br> India Fellowship",
+          "description": "A year-long scholarly programme supporting book-length works rooted in India's civilisational realities.",
+          "image": "/assets/aif-identity-reverse.svg",
+          "link": {
+            "label": "Explore",
+            "href": "/accelerating-india-fellowship/"
+          },
+          "background": "/assets/img_aif.jpg",
+          "color": "#641a32"
+        },
+        {
+          "title": "Mookerjee<br> Fellowship",
+          "description": "A year-long programme placing trained young professionals in distinguished political and legislative offices.",
+          "image": "/assets/mookerjee-fellowship-identity-reverse.svg",
+          "link": {
+            "label": "Explore",
+            "href": "/mookerjee-fellowship/"
+          },
+          "background": "/assets/img_mf.jpg",
+          "color": "#ac4f33"
+        }
+      ]
+    },
+    {
+      "id": "alumni",
+      "type": "alumni",
+      "heading": "Meet our <em>fellows</em>",
+      "paragraphs": [
+        "<p>The Mookerjee Fellowship brings together talented young professionals from across the country. Explore the Fellows from each batch and learn more about the individuals who are part of PPGF's flagship programme.</p>"
+      ]
+    },
+    {
+      "id": "section-5821e5b",
+      "type": "cta",
+      "heading": "Start<em> your</em><br>governance journey",
+      "paragraphs": [
+        "<div><p>PPGF invites you to explore fellowships, courses, and learning opportunities designed to help you engage<br>with governance and public systems, effectively and impactfully.</p></div>"
+      ],
+      "image": "/assets/gov-journeyBg.webp",
+      "buttons": [
+        {
+          "label": "Apply Now",
+          "href": "/introductory-course-to-political-consulting/#apply"
+        }
+      ]
+    }
+  ]
+}

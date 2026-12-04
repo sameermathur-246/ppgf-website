@@ -1,0 +1,128 @@
+{
+  "title": "Learning Pathways",
+  "route": "/learning-pathways/",
+  "sections": [
+    {
+      "id": "section-02891bc",
+      "heading": "Learning <em>Pathways</em>",
+      "paragraphs": [
+        "Structured journeys designed to help students and young professionals explore governance, public policy, politics, and<br> institutional systems through progressive learning and practical exposure."
+      ],
+      "type": "banner",
+      "image": "/assets/learning-pathwaysBanner-scaled.webp"
+    },
+    {
+      "id": "section-ccd01ae",
+      "heading": "Building Understanding<br>Through <em>Structured Learning</em>",
+      "paragraphs": [
+        "<p>PPGF’s learning pathways are designed to create accessible and progressive entry points into governance and public affairs. Whether participants are beginning their journey or seeking deeper institutional understanding, each pathway combines structured learning, mentorship, collaborative engagement, and practical exposure.</p><p>The objective is to help learners move beyond theoretical understanding and develop meaningful awareness of how governance systems, policymaking processes, and political institutions function in practice.</p>"
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "section-5828398",
+      "heading": "Governance <em>Foundations</em>",
+      "paragraphs": [
+        "<p>An introductory learning pathway focused on helping participants understand the basics of governance, public administration, policymaking systems, and institutional structures.</p>",
+        "<p><strong>What You Learn</strong></p>",
+        "<ul>\n \t<li>Structure of governance systems</li>\n \t<li>Public administration basics</li>\n \t<li>Institutional functioning</li>\n \t<li>Introduction to policymaking</li>\n \t<li>Governance challenges in India</li>\n</ul>",
+        "<p><strong>Best Suited For</strong></p>",
+        "<p>Students and beginners exploring governance and public affairs for the first time.</p>"
+      ],
+      "type": "editorial",
+      "buttons": [],
+      "reverse": false,
+      "image": "/assets/gov-foundations.webp",
+      "background": "/assets/Asset-14.webp"
+    },
+    {
+      "id": "section-92b9fa0",
+      "heading": "Policy & <em>Research</em> Learning",
+      "paragraphs": [
+        "Focused on developing analytical thinking, policy understanding, research orientation, and institutional analysis through structured exposure and guided learning.",
+        "<p><strong>What You Learn</strong></p>",
+        "<ul><li>Policy analysis fundamentals</li><li>Governance research methods</li><li>Public systems understanding</li><li>Legislative and institutional processes</li><li>Writing and analytical frameworks</li></ul>",
+        "<p><strong>Best Suited For</strong></p>",
+        "<p>Participants interested in public policy, research, governance analysis, and institutional studies</p>"
+      ],
+      "type": "editorial",
+      "buttons": [],
+      "reverse": false,
+      "image": "/assets/policy-research.webp",
+      "background": "/assets/Asset-14.webp"
+    },
+    {
+      "id": "section-fa9e64d",
+      "heading": "Politics & <em>Public Leadership</em>",
+      "paragraphs": [
+        "An interdisciplinary pathway exploring political systems, electoral processes, campaign structures, communication strategy, and public leadership.",
+        "<p><strong>What You Learn</strong></p>",
+        "<ul>\n<li>Political systems and elections</li>\n<li>Campaign strategy basics</li>\n<li>Public communication</li>\n<li>Political consulting exposure</li>\n<li>Leadership and public engagement</li>\n</ul>",
+        "<p><strong>Best Suited For</strong></p>",
+        "<p>Individuals interested in politics, campaigns, consulting, public leadership, and democratic systems.</p>"
+      ],
+      "type": "editorial",
+      "buttons": [],
+      "reverse": false,
+      "image": "/assets/politics-public.webp",
+      "background": "/assets/Asset-14.webp"
+    },
+    {
+      "id": "section-14e7b68",
+      "heading": "How <em>Learning</em><br>Happens at PPGF",
+      "paragraphs": [
+        "PPGF combines structured academic understanding with practical and collaborative learning environments designed around governance and institutional exposure."
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "section-54b1849",
+      "heading": "<em>Experience</em> Highlights",
+      "paragraphs": [],
+      "type": "learning",
+      "image": "/assets/learning-happens.webp",
+      "cards": [
+        {
+          "title": "Workshops & Discussions",
+          "description": "Interactive sessions with practitioners and mentors."
+        },
+        {
+          "title": "Institutional Exposure",
+          "description": "Understanding governance systems beyond textbooks."
+        },
+        {
+          "title": "Collaborative Learning",
+          "description": "Peer discussions, simulations, and assignments."
+        },
+        {
+          "title": "Real-World Perspective",
+          "description": "Exposure to governance and political realities."
+        }
+      ]
+    },
+    {
+      "id": "section-1cc6d4b",
+      "heading": "Who Are These<br><em>Pathways</em> For?",
+      "paragraphs": [
+        "<p>PPGF learning pathways are designed for individuals curious about governance, public affairs, policy systems, politics, and institutional processes.</p>",
+        "<ul><li>Undergraduate students</li><li>Postgraduate students</li><li>Early professionals</li><li>Policy enthusiasts</li><li>Aspiring public leaders</li><li>Individuals exploring governance careers</li></ul>"
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "section-5821e5b",
+      "heading": "Start Your <em>Learning Journey</em>",
+      "paragraphs": [
+        "<p>Explore structured pathways designed to help you understand governance, institutions, public policy, and<br>political systems through practical exposure and interdisciplinary learning.</p>"
+      ],
+      "type": "cta",
+      "image": "/assets/beyond-classroomBg.webp",
+      "buttons": [
+        {
+          "href": "/introductory-course-to-political-consulting/#apply",
+          "label": "Apply Now"
+        }
+      ]
+    }
+  ]
+}

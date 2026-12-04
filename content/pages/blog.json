@@ -1,0 +1,39 @@
+{
+  "title": "Blog",
+  "route": "/blog/",
+  "sections": [
+    {
+      "id": "blog",
+      "type": "articles",
+      "heading": "Blog",
+      "paragraphs": [],
+      "articles": [
+        {
+          "title": "Cleared for Takeoff: Bharat’s Journey to Aviation Supremacy",
+          "href": "/cleared-for-takeoff-bharats-journey-to-aviation-supremacy/",
+          "image": "/assets/img_avation-850x480.jpg",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "India Hosting the Olympics",
+          "href": "/india-hosting-the-olympics/",
+          "image": "/assets/img_olympics-850x480.jpg",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "Rising East: BJP’s Northeast Success Story",
+          "href": "/rising-east-bjps-northeast-success-story/",
+          "image": "/assets/img_bjp-northeast-850x480.jpg",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "India’s First Coal Exchange: Key to Enhance Market Transparency",
+          "href": "/indias-first-coal-exchange-key-to-enhance-market-transparency/",
+          "image": "/assets/img_coal-exchange-850x480.jpg",
+          "date": "2026-07-04"
+        }
+      ],
+      "titleLevel": 1
+    }
+  ]
+}

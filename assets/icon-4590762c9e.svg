@@ -1,0 +1,25 @@
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184.9 184.9">
+  <defs>
+    <style>
+      .gipathOne, .gipathTwo { fill: none;}
+      .gipathTwo { stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3px;}
+      
+      @keyframes float {
+        0% { transform: translateY(4px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(4px); }
+      }
+      
+      #Layer_1-2 {
+        animation: float 1.8s ease-in-out infinite;
+        transform-origin: center;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <circle class="gipathOne" cx="92.45" cy="92.45" r="92.45"/>
+      <path class="gipathTwo" d="M41.84,129.14h101.22v9.05H41.84v-9.05ZM41.84,77.14h101.22v9.05H41.84v-9.05ZM137.51,76.93v-12.96H47.4v12.96M55.63,86.76v41.81M47.4,128.57v-41.81M76.1,86.76v41.81M67.87,128.57v-41.81M96.57,86.76v41.81M88.34,128.57v-41.81M117.04,86.76v41.81M108.81,128.57v-41.81M137.51,86.76v41.81M129.28,128.57v-41.81M92.45,63.77v-11.41M92.45,36.98v15.37h20.47l-4.09-7.69,4.09-7.69h-20.47Z" data-original="#fff"/>
+    </g>
+  </g>
+</svg>

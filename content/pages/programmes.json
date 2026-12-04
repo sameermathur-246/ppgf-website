@@ -1,0 +1,132 @@
+{
+  "title": "Programmes",
+  "route": "/programmes/",
+  "sections": [
+    {
+      "id": "section-02891bc",
+      "heading": "<em>Learning Pathways</em><br>in Governance",
+      "paragraphs": [],
+      "type": "banner",
+      "image": "/assets/programmesBanner-scaled.webp"
+    },
+    {
+      "id": "section-ccd01ae",
+      "heading": "<em>Programmes</em> at PPGF",
+      "paragraphs": [
+        "<p>PPGF’s programmes are designed to help students and young professionals build a deeper understanding of governance, public policy, political systems, and institutional processes through structured and experience-driven learning environments.</p><p>The foundation believes that meaningful engagement with governance cannot emerge through theory alone. Its programmes combine academic understanding with practical exposure, collaborative learning, mentorship, and institutional interaction to help participants understand how public systems function in practice.</p><p>Each programme is designed with a distinct learning objective — whether introducing participants to governance fundamentals, developing policy-oriented analytical thinking, or creating exposure to political consulting and public affairs ecosystems.</p><p>Through fellowships, courses, workshops, and institutional engagement, PPGF aims to create accessible pathways for individuals seeking long-term involvement in governance, policy research, politics, leadership, and public systems.</p>"
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "section-f76ff67",
+      "heading": "<em>Flagship</em> Programmes",
+      "paragraphs": [
+        "<p>Structured initiatives designed for different stages of learning and professional exploration.</p>"
+      ],
+      "type": "heading",
+      "tone": "gray"
+    },
+    {
+      "id": "section-5828398",
+      "heading": "<em>Mookerjee</em> Fellowship (MF)",
+      "paragraphs": [
+        "<p>A structured introduction to governance, public institutions, and policy thinking through guided modules and practitioner interaction.</p>",
+        "<ul><li>Ideal for first-time learners</li><li>Foundational exposure to governance systems</li><li>Mentored learning environment</li></ul>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/mookerjee-fellowship/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": false,
+      "image": "/assets/mf-thum-bw.webp",
+      "tone": "rose"
+    },
+    {
+      "id": "section-952290b",
+      "heading": "<em>Accelerating India</em> Fellowship",
+      "paragraphs": [
+        "An immersive programme introducing participants to policymaking processes, governance frameworks, and institutional understanding.",
+        "<ul>\n \t<li>Practical governance exposure</li>\n \t<li>Interactive discussions &amp; sessions</li>\n \t<li>Public affairs understanding</li>\n</ul>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/accelerating-india-fellowship/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": true,
+      "image": "/assets/aif-thum-bw.webp",
+      "tone": "blush"
+    },
+    {
+      "id": "section-d879b83",
+      "heading": "<em>ICPC</em>",
+      "paragraphs": [
+        "A foundational introduction to political consulting, campaign systems, communication strategy, and public engagement.",
+        "<ul>\n \t<li>Political communication basics</li>\n \t<li>Campaign systems overview</li>\n \t<li>Strategy-led learning</li>\n</ul>"
+      ],
+      "type": "editorial",
+      "buttons": [
+        {
+          "href": "/introductory-course-to-political-consulting/",
+          "label": "Learn More"
+        }
+      ],
+      "reverse": false,
+      "image": "/assets/icpc-thum-bw.webp",
+      "tone": "gold"
+    },
+    {
+      "id": "section-14e7b68",
+      "heading": "Learning Through <em>Exposure</em>",
+      "paragraphs": [
+        "<p>PPGF programmes combine structured academic understanding with practical institutional exposure, collaborative discussions, mentorship, and governance-oriented engagement.</p>"
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "section-54b1849",
+      "heading": "<em>Experience</em> Highlights",
+      "paragraphs": [],
+      "type": "learning",
+      "image": "/assets/highlightsBg.webp",
+      "cards": [
+        {
+          "title": "Workshops & Discussions",
+          "description": "Interactive learning environments with peers and practitioners."
+        },
+        {
+          "title": "Institutional Perspective",
+          "description": "Understanding governance systems beyond textbooks."
+        },
+        {
+          "title": "Research Orientation",
+          "description": "Developing analytical and policy-thinking abilities."
+        },
+        {
+          "title": "Real-World Exposure",
+          "description": "Connecting learning with governance and political realities."
+        }
+      ]
+    },
+    {
+      "id": "section-5821e5b",
+      "heading": "Explore Governance<br><em>Beyond the Classroom</em>",
+      "paragraphs": [
+        "Join immersive programmes designed to help you understand policy, politics, and<br> governance through structured learning and practical exposure."
+      ],
+      "type": "cta",
+      "image": "/assets/beyond-classroomBg.webp",
+      "buttons": [
+        {
+          "href": "/introductory-course-to-political-consulting/#apply",
+          "label": "Apply Now"
+        }
+      ]
+    }
+  ]
+}
